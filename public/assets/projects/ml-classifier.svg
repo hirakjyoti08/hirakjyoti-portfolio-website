@@ -1,0 +1,13 @@
+<svg width="800" height="450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#grad1)"/>
+  <circle cx="400" cy="180" r="60" fill="white" fill-opacity="0.2"/>
+  <path d="M360 170 L400 195 L440 155" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="320" font-family="system-ui" font-size="28" fill="white" text-anchor="middle" dominant-baseline="middle" font-weight="600">Xtract</text>
+  <text x="400" y="360" font-family="system-ui" font-size="14" fill="white" fill-opacity="0.8" text-anchor="middle">Research Paper AI</text>
+</svg>

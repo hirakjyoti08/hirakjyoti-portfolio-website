@@ -1,0 +1,318 @@
+{
+  "communities": {
+    "0": [
+      "data_blog_getfeaturedposts",
+      "data_blog_getpostbyslug",
+      "data_blog_getpostsbycategory",
+      "data_blog_getrelatedposts",
+      "pages_blogpost_blogpost",
+      "src_data_blog_js",
+      "src_pages_blogpost_jsx",
+      "src_utils_utils_js",
+      "utils_utils_formatdate",
+      "utils_utils_getreadingtime",
+      "utils_utils_slugify",
+      "utils_utils_truncate"
+    ],
+    "1": [
+      "data_projects_getfeaturedprojects",
+      "data_projects_getprojectbyid",
+      "data_projects_getprojectsbycategory",
+      "home_featuredprojects_featuredprojects",
+      "projects_featuredprojects_featuredprojects",
+      "src_components_home_featuredprojects_jsx",
+      "src_components_projects_featuredprojects_jsx",
+      "src_data_projects_js"
+    ],
+    "2": [
+      "layout_header_header",
+      "layout_navbar_navbar",
+      "pages_contact_contact",
+      "src_components_layout_header_jsx",
+      "src_components_layout_navbar_jsx",
+      "src_pages_contact_jsx",
+      "utils_utils_cn"
+    ],
+    "3": [
+      "context_themecontext_getinitialtheme",
+      "context_themecontext_themeprovider",
+      "context_themecontext_usetheme",
+      "src_components_ui_themetoggle_jsx",
+      "src_context_themecontext_jsx",
+      "ui_themetoggle_themetoggle"
+    ],
+    "4": [
+      "hooks_index_usedebounce",
+      "hooks_index_uselocalstorage",
+      "hooks_index_usemediaquery",
+      "hooks_index_usescrollposition",
+      "hooks_index_usescrollreveal",
+      "src_hooks_index_js"
+    ],
+    "5": [
+      "pages_resume_resume",
+      "pages_resume_skillbar",
+      "pages_resume_skillcategory",
+      "pages_resume_timelineitem",
+      "src_pages_resume_jsx"
+    ],
+    "6": [
+      "src_app_animatedroutes",
+      "src_app_app",
+      "src_app_jsx"
+    ],
+    "7": [
+      "home_experience_experience",
+      "home_experience_timelineitem",
+      "src_components_home_experience_jsx"
+    ],
+    "8": [
+      "home_cta_cta",
+      "src_components_home_cta_jsx"
+    ],
+    "9": [
+      "home_timelineitem_timelineitem",
+      "src_components_home_timelineitem_jsx"
+    ],
+    "10": [
+      "home_about_about",
+      "src_components_home_about_jsx"
+    ],
+    "11": [
+      "home_skills_skills",
+      "src_components_home_skills_jsx"
+    ],
+    "12": [
+      "home_hero_hero",
+      "src_components_home_hero_jsx"
+    ],
+    "13": [
+      "layout_layout_layout",
+      "src_components_layout_layout_jsx"
+    ],
+    "14": [
+      "layout_footer_footer",
+      "src_components_layout_footer_jsx"
+    ],
+    "15": [
+      "pages_blog_blog",
+      "src_pages_blog_jsx"
+    ],
+    "16": [
+      "pages_notfound_notfound",
+      "src_pages_notfound_jsx"
+    ],
+    "17": [
+      "pages_projects_projects",
+      "src_pages_projects_jsx"
+    ],
+    "18": [
+      "pages_home_home",
+      "src_pages_home_jsx"
+    ],
+    "19": [
+      "tailwind_config_js"
+    ],
+    "20": [
+      "vite_config_js"
+    ],
+    "21": [
+      "postcss_config_js"
+    ],
+    "22": [
+      "src_main_jsx"
+    ],
+    "23": [
+      "src_utils_animations_js"
+    ],
+    "24": [
+      "src_components_ui_input_jsx"
+    ],
+    "25": [
+      "src_components_ui_button_jsx"
+    ],
+    "26": [
+      "src_components_ui_badge_jsx"
+    ],
+    "27": [
+      "src_components_ui_card_jsx"
+    ],
+    "28": [
+      "src_data_experience_js"
+    ],
+    "29": [
+      "src_data_skills_js"
+    ],
+    "30": [
+      "src_data_resume_js"
+    ],
+    "31": [
+      "src_data_social_js"
+    ]
+  },
+  "cohesion": {
+    "0": 0.21,
+    "1": 0.25,
+    "2": 0.29,
+    "3": 0.33,
+    "4": 0.33,
+    "5": 0.4,
+    "6": 0.67,
+    "7": 0.67,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0
+  },
+  "gods": [
+    {
+      "id": "pages_blogpost_blogpost",
+      "label": "BlogPost()",
+      "degree": 5
+    },
+    {
+      "id": "utils_utils_cn",
+      "label": "cn()",
+      "degree": 4
+    },
+    {
+      "id": "data_projects_getfeaturedprojects",
+      "label": "getFeaturedProjects()",
+      "degree": 3
+    },
+    {
+      "id": "data_blog_getpostbyslug",
+      "label": "getPostBySlug()",
+      "degree": 3
+    },
+    {
+      "id": "data_blog_getrelatedposts",
+      "label": "getRelatedPosts()",
+      "degree": 3
+    },
+    {
+      "id": "context_themecontext_usetheme",
+      "label": "useTheme()",
+      "degree": 2
+    },
+    {
+      "id": "utils_utils_formatdate",
+      "label": "formatDate()",
+      "degree": 2
+    },
+    {
+      "id": "utils_utils_getreadingtime",
+      "label": "getReadingTime()",
+      "degree": 2
+    },
+    {
+      "id": "ui_themetoggle_themetoggle",
+      "label": "ThemeToggle()",
+      "degree": 2
+    },
+    {
+      "id": "home_featuredprojects_featuredprojects",
+      "label": "FeaturedProjects()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "BlogPost()",
+      "target": "formatDate()",
+      "source_files": [
+        "src/pages/BlogPost.jsx",
+        "src/utils/utils.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `formatDate()` unexpectedly reaches hub `BlogPost()`"
+    },
+    {
+      "source": "BlogPost()",
+      "target": "getReadingTime()",
+      "source_files": [
+        "src/pages/BlogPost.jsx",
+        "src/utils/utils.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `getReadingTime()` unexpectedly reaches hub `BlogPost()`"
+    },
+    {
+      "source": "ThemeToggle()",
+      "target": "useTheme()",
+      "source_files": [
+        "src/components/ui/ThemeToggle.jsx",
+        "src/context/ThemeContext.jsx"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "Header()",
+      "target": "cn()",
+      "source_files": [
+        "src/components/layout/Header.jsx",
+        "src/utils/utils.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "Navbar()",
+      "target": "cn()",
+      "source_files": [
+        "src/components/layout/Navbar.jsx",
+        "src/utils/utils.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `cn()` connect `Community 2` to `Community 0`?",
+      "why": "High betweenness centrality (0.024) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 4 inferred relationships involving `BlogPost()` (e.g. with `getPostBySlug()` and `getRelatedPosts()`) actually correct?",
+      "why": "`BlogPost()` has 4 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `cn()` (e.g. with `Header()` and `Navbar()`) actually correct?",
+      "why": "`cn()` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `getFeaturedProjects()` (e.g. with `FeaturedProjects()` and `FeaturedProjects()`) actually correct?",
+      "why": "`getFeaturedProjects()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    }
+  ]
+}

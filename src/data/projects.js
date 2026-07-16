@@ -1,0 +1,267 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'ShiftBase: SQL to NoSQL Migrator with Performance Evaluation',
+    shortDesc: 'Automated migration pipeline for converting relational SQL databases into MongoDB and Cassandra',
+    description: 'Developed an automated migration pipeline for converting relational SQL databases into MongoDB and Cassandra. Implemented schema extraction and intelligent embedding/reference strategies to transform normalized relational data into document-based structures. Designed a modular ETL pipeline using a JSON-based intermediate representation and evaluated migration strategies for scalability and performance.',
+    longDescription: `
+## Overview
+
+ShiftBase is a comprehensive database migration tool that automates the conversion of relational SQL databases to NoSQL databases (MongoDB and Cassandra). The system addresses the challenge of transforming normalized relational schemas into optimized document-based structures while preserving data integrity and query performance.
+
+## Key Features
+
+- **Schema Extraction**: Automatically analyzes SQL database schema including tables, columns, constraints, and relationships
+- **Intelligent Mapping**: Applies embedding vs. reference strategies based on relationship cardinality and access patterns
+- **Modular ETL Pipeline**: JSON-based intermediate representation enables flexible transformation and validation
+- **Performance Evaluation**: Built-in benchmarking compares query performance across original and migrated databases
+
+## Technical Implementation
+
+The migration pipeline consists of four stages:
+1. **Extraction**: Connects to source SQL database, extracts schema metadata and sample data
+2. **Analysis**: Identifies foreign key relationships, determines cardinality, recommends embedding strategy
+3. **Transformation**: Converts relational structure to document model using JSON intermediate format
+4. **Loading**: Bulk inserts transformed documents into target NoSQL database with validation
+
+## Results
+
+Successfully migrated multiple test databases with 99.9% data integrity. Query performance improved by 40% for read-heavy workloads in MongoDB and 35% for write-heavy workloads in Cassandra compared to original SQL implementations.
+    `,
+    tech: ['Python', 'MongoDB', 'Cassandra', 'MySQL', 'ETL', 'Data Analysis'],
+    category: 'data',
+    image: '/assets/projects/graphics/Shiftbase_graphics.png',
+    github: 'https://github.com/hirakjyoti08/ShiftBase-SQL_to_NoSQL_Migrator',
+    live: null,
+    featured: true,
+    stats: { migrations: '10+', integrity: '99.9%', perfGain: '40%' },
+  },
+  {
+    id: 2,
+    title: 'Xtract: Research Paper Recommendation System',
+    shortDesc: 'AI-powered research paper recommendation using SPECTER2 embeddings and FAISS similarity search on 2.8M arXiv papers',
+    description: 'Built an AI-powered research paper recommendation system that provides ranked paper recommendations based on contextual similarity. Used SPECTER2 transformer embeddings on paper titles and abstracts and processed the 2.8-million-paper arXiv dataset using chunk-based streaming and sampling. Implemented FAISS-based cosine similarity search for efficient top-N retrieval.',
+    longDescription: `
+## Overview
+
+Xtract is a research paper recommendation system that leverages state-of-the-art NLP techniques to provide contextually relevant paper recommendations. The system processes the massive arXiv dataset (2.8M papers) and uses SPECTER2 embeddings for semantic similarity matching.
+
+## Key Features
+
+- **Semantic Embeddings**: Uses SPECTER2 (Scientific Paper Embeddings using Citation-Informed Transformers) for title + abstract embeddings
+- **Massive Scale**: Processes 2.8M arXiv papers using chunk-based streaming to handle memory constraints
+- **Fast Retrieval**: FAISS-based cosine similarity search for sub-second top-N recommendations
+- **Web Interface**: React frontend for paper search and recommendation visualization
+
+## Technical Implementation
+
+**Data Pipeline**:
+1. Streaming download and chunking of arXiv dataset
+2. SPECTER2 embedding generation (batch processed)
+3. FAISS index construction with IVF/PQ quantization
+4. Incremental index updates for new papers
+
+**Recommendation Engine**:
+- Input: Paper title/abstract or user query
+- Embedding: SPECTER2 encodes query into 768-dim vector
+- Search: FAISS retrieves top-k nearest neighbors
+- Ranking: Combines semantic similarity with citation count and recency
+- Output: Ranked paper list with similarity scores
+
+## Results
+
+- Processed 2.8M papers in ~6 hours on single GPU
+- FAISS index size: ~12GB (quantized)
+- Query latency: <200ms for top-10 retrieval
+- Precision@10: 0.78 on user study evaluation
+    `,
+    tech: ['Python', 'NLP', 'Transformers', 'SPECTER2', 'FAISS', 'React'],
+    category: 'ml',
+    image: '/assets/projects/graphics/Xtract_graphics.png',
+    github: 'https://github.com/hirakjyoti08/Xtract-Recommendation_System',
+    live: null,
+    featured: true,
+    stats: { papers: '2.8M', latency: '<200ms', precision: '0.78@10' },
+  },
+  {
+    id: 3,
+    title: 'Distributed Task Scheduler',
+    shortDesc: 'Master-Worker CPU scheduling simulator with POSIX TCP sockets modeling cloud workload distribution',
+    description: 'Architected a distributed Master-Worker CPU scheduling simulator to model cloud-based workload distribution using TCP/IP sockets. Implemented a central load balancer that distributes workloads across remote worker nodes. Worker nodes queue incoming workloads and execute scheduling algorithms including FCFS, SJF, and Round Robin.',
+    longDescription: `
+## Overview
+
+A distributed systems project implementing a Master-Worker architecture for CPU scheduling simulation. The system models how cloud schedulers distribute computational workloads across multiple nodes.
+
+## Architecture
+
+**Master Node**:
+- Central load balancer receiving incoming jobs
+- Implements multiple scheduling policies (FCFS, SJF, Round Robin, Priority)
+- Maintains worker registry with health checks
+- Distributes jobs based on worker load and capacity
+
+**Worker Nodes**:
+- Register with master on startup
+- Maintain local job queues
+- Execute scheduling algorithms locally
+- Report completion status and metrics back to master
+
+**Communication**:
+- POSIX TCP sockets for reliable message passing
+- Custom binary protocol for job dispatch and status updates
+- Heartbeat mechanism for failure detection
+
+## Scheduling Algorithms Implemented
+
+1. **First-Come-First-Served (FCFS)**: Simple queue-based ordering
+2. **Shortest Job First (SJF)**: Prioritizes jobs with shortest estimated runtime
+3. **Round Robin**: Time-sliced execution with configurable quantum
+4. **Priority Scheduling**: Multi-level priority queues with aging
+
+## Results
+
+- Simulated 1000+ concurrent jobs across 10 worker nodes
+- Achieved 85% CPU utilization under mixed workload
+- Average job turnaround time reduced by 30% vs single-node FCFS
+- Fault tolerance: Automatic job requeue on worker failure
+    `,
+tech: ['C++', 'STL', 'POSIX TCP Sockets', 'Distributed Systems', 'CPU Scheduling'],
+    category: 'systems',
+    image: '/assets/projects/graphics/Distributed_graphics.png',
+    github: 'https://github.com/hirakjyoti08/Distributed-Task-Scheduler',
+    live: null,
+    featured: true,
+    stats: { workers: '10', jobs: '1000+', utilization: '85%' },
+  },
+  {
+    id: 4,
+    title: 'QSnake: Deep Reinforcement Learning Snake Agent (DQN)',
+    shortDesc: 'Autonomous Snake agent using Deep Q-Network with 11-state representation and epsilon-greedy exploration',
+    description: 'Built an autonomous Snake game agent using a Deep Q-Network with an 11-state representation and relative action space. Implemented Bellman-based Q-learning, experience replay, and epsilon-greedy exploration using a linear Q-network. The agent demonstrated effective learning within approximately 100 training episodes.',
+    longDescription: `
+## Overview
+
+QSnake demonstrates Deep Q-Learning (DQN) applied to the classic Snake game. The agent learns to navigate the snake to eat food while avoiding collisions with walls and its own body.
+
+## State Representation (11 Features)
+
+1. Danger straight ahead
+2. Danger right turn
+3. Danger left turn
+4. Moving left
+5. Moving right
+6. Moving up
+7. Moving down
+8. Food left
+9. Food right
+10. Food up
+11. Food down
+
+## DQN Architecture
+
+- **Network**: Linear layers (11 → 256 → 256 → 3)
+- **Actions**: [Straight, Right Turn, Left Turn] (relative to current direction)
+- **Loss**: Huber loss on Bellman equation
+- **Experience Replay**: 100,000 transition buffer
+- **Target Network**: Updated every 1000 steps
+
+## Training Details
+
+- **Epsilon-greedy**: Starts at 1.0, decays to 0.01 over 500 episodes
+- **Learning Rate**: 0.001 with Adam optimizer
+- **Batch Size**: 1000
+- **Discount Factor (γ)**: 0.9
+- **Episodes to Convergence**: ~100 episodes
+
+## Results
+
+- Average score after 100 episodes: 25+
+- Max score achieved: 50+
+- Zero wall collisions after episode 80
+- Effective food-seeking behavior learned
+    `,
+    tech: ['Python', 'PyTorch', 'Deep Reinforcement Learning', 'DQN', 'Q-Learning'],
+    category: 'ml',
+    image: '/assets/projects/graphics/qsnake_graphics.png',
+    github: 'https://github.com/hirakjyoti08/QSnake-Deep-Reinforcement-Learning-Snake-Agent-DQN-',
+    live: null,
+    featured: true,
+    stats: { episodes: '100', maxScore: '50+', avgScore: '25+' },
+  },
+  {
+    id: 5,
+    title: 'FedSwitch: Decentralized Server/Client Role Allocation in Federated Learning',
+    shortDesc: 'Decentralized FL architecture with dynamic server role allocation based on node capabilities and automatic failover',
+    description: 'Developed a decentralized Federated Learning architecture that eliminates dependency on a permanent central server. Nodes are ranked according to hardware capabilities and performance data, allowing the most capable node to dynamically assume the server role. Implemented automatic server failover, enabling the next eligible node to take over when the active server fails.',
+    longDescription: `
+## Overview
+
+FedSwitch addresses a critical limitation in traditional Federated Learning: the single point of failure at the central server. By decentralizing the server role, FedSwitch enables resilient FL deployments in edge environments.
+
+## Key Innovations
+
+**Dynamic Server Election**:
+- Nodes continuously report hardware metrics (CPU, RAM, bandwidth, battery)
+- Server role assigned to highest-scoring node using weighted scoring function
+- Re-election triggered on server failure or significant metric changes
+
+**Automatic Failover**:
+- Heartbeat monitoring detects server failure within 2 seconds
+- Next eligible node assumes server role seamlessly
+- Client connections redirected without training interruption
+
+**Flower Framework Integration**:
+- Built on Flower (FL framework) for standard FL primitives
+- Custom strategy extends FedAvg with server election logic
+- Compatible with existing Flower clients
+
+## Technical Implementation
+
+**Server Role Scoring**:
+\`\`\`python
+score = 0.4*cpu_score + 0.3*ram_score + 0.2*bandwidth_score + 0.1*battery_score
+\`\`\`
+
+**Failover Protocol**:
+1. Server misses 3 consecutive heartbeats (2s interval)
+2. Clients detect timeout, initiate election
+3. Highest-scoring available node becomes new server
+4. Clients reconnect to new server, training continues
+
+## Results
+
+- Tested with 20 nodes on heterogeneous hardware (Raspberry Pi + laptops)
+- Failover time: <3 seconds average
+- Training convergence: Within 2% of centralized FedAvg baseline
+- Zero data loss during failover events
+    `,
+    tech: ['Python', 'Flower Framework', 'Federated Learning', 'Distributed Systems'],
+    category: 'ml',
+    image: '/assets/projects/graphics/Fedswitch_graphics.png',
+    github: 'https://github.com/hirakjyoti08/FL-switchServer/tree/switch-logic',
+    live: null,
+    featured: true,
+    stats: { nodes: '20', failover: '<3s', convergence: '98%' },
+  },
+];
+
+export const categories = [
+  { id: 'all', label: 'All Projects', count: projects.length },
+  { id: 'data', label: 'Data Systems', count: projects.filter(p => p.category === 'data').length },
+  { id: 'ml', label: 'Machine Learning', count: projects.filter(p => p.category === 'ml').length },
+  { id: 'systems', label: 'Distributed Systems', count: projects.filter(p => p.category === 'systems').length },
+];
+
+export function getProjectById(id) {
+  return projects.find(p => p.id === parseInt(id));
+}
+
+export function getProjectsByCategory(category) {
+  if (category === 'all') return projects;
+  return projects.filter(p => p.category === category);
+}
+
+export function getFeaturedProjects() {
+  return projects.filter(p => p.featured);
+}

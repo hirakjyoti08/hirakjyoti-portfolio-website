@@ -1,0 +1,1459 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "tailwind.config.js",
+      "file_type": "code",
+      "source_file": "tailwind.config.js",
+      "source_location": "L1",
+      "id": "tailwind_config_js",
+      "community": 19,
+      "norm_label": "tailwind.config.js"
+    },
+    {
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "vite.config.js",
+      "source_location": "L1",
+      "id": "vite_config_js",
+      "community": 20,
+      "norm_label": "vite.config.js"
+    },
+    {
+      "label": "postcss.config.js",
+      "file_type": "code",
+      "source_file": "postcss.config.js",
+      "source_location": "L1",
+      "id": "postcss_config_js",
+      "community": 21,
+      "norm_label": "postcss.config.js"
+    },
+    {
+      "label": "main.jsx",
+      "file_type": "code",
+      "source_file": "src/main.jsx",
+      "source_location": "L1",
+      "id": "src_main_jsx",
+      "community": 22,
+      "norm_label": "main.jsx"
+    },
+    {
+      "label": "App.jsx",
+      "file_type": "code",
+      "source_file": "src/App.jsx",
+      "source_location": "L1",
+      "id": "src_app_jsx",
+      "community": 6,
+      "norm_label": "app.jsx"
+    },
+    {
+      "label": "AnimatedRoutes()",
+      "file_type": "code",
+      "source_file": "src/App.jsx",
+      "source_location": "L19",
+      "id": "src_app_animatedroutes",
+      "community": 6,
+      "norm_label": "animatedroutes()"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "src/App.jsx",
+      "source_location": "L44",
+      "id": "src_app_app",
+      "community": 6,
+      "norm_label": "app()"
+    },
+    {
+      "label": "ThemeContext.jsx",
+      "file_type": "code",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L1",
+      "id": "src_context_themecontext_jsx",
+      "community": 3,
+      "norm_label": "themecontext.jsx"
+    },
+    {
+      "label": "getInitialTheme()",
+      "file_type": "code",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L5",
+      "id": "context_themecontext_getinitialtheme",
+      "community": 3,
+      "norm_label": "getinitialtheme()"
+    },
+    {
+      "label": "ThemeProvider()",
+      "file_type": "code",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L12",
+      "id": "context_themecontext_themeprovider",
+      "community": 3,
+      "norm_label": "themeprovider()"
+    },
+    {
+      "label": "useTheme()",
+      "file_type": "code",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L36",
+      "id": "context_themecontext_usetheme",
+      "community": 3,
+      "norm_label": "usetheme()"
+    },
+    {
+      "label": "animations.js",
+      "file_type": "code",
+      "source_file": "src/utils/animations.js",
+      "source_location": "L1",
+      "id": "src_utils_animations_js",
+      "community": 23,
+      "norm_label": "animations.js"
+    },
+    {
+      "label": "utils.js",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L1",
+      "id": "src_utils_utils_js",
+      "community": 0,
+      "norm_label": "utils.js"
+    },
+    {
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L1",
+      "id": "utils_utils_cn",
+      "community": 2,
+      "norm_label": "cn()"
+    },
+    {
+      "label": "formatDate()",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L5",
+      "id": "utils_utils_formatdate",
+      "community": 0,
+      "norm_label": "formatdate()"
+    },
+    {
+      "label": "getReadingTime()",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L14",
+      "id": "utils_utils_getreadingtime",
+      "community": 0,
+      "norm_label": "getreadingtime()"
+    },
+    {
+      "label": "slugify()",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L21",
+      "id": "utils_utils_slugify",
+      "community": 0,
+      "norm_label": "slugify()"
+    },
+    {
+      "label": "truncate()",
+      "file_type": "code",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L28",
+      "id": "utils_utils_truncate",
+      "community": 0,
+      "norm_label": "truncate()"
+    },
+    {
+      "label": "ThemeToggle.jsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/ThemeToggle.jsx",
+      "source_location": "L1",
+      "id": "src_components_ui_themetoggle_jsx",
+      "community": 3,
+      "norm_label": "themetoggle.jsx"
+    },
+    {
+      "label": "ThemeToggle()",
+      "file_type": "code",
+      "source_file": "src/components/ui/ThemeToggle.jsx",
+      "source_location": "L5",
+      "id": "ui_themetoggle_themetoggle",
+      "community": 3,
+      "norm_label": "themetoggle()"
+    },
+    {
+      "label": "Input.jsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Input.jsx",
+      "source_location": "L1",
+      "id": "src_components_ui_input_jsx",
+      "community": 24,
+      "norm_label": "input.jsx"
+    },
+    {
+      "label": "Button.jsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Button.jsx",
+      "source_location": "L1",
+      "id": "src_components_ui_button_jsx",
+      "community": 25,
+      "norm_label": "button.jsx"
+    },
+    {
+      "label": "Badge.jsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Badge.jsx",
+      "source_location": "L1",
+      "id": "src_components_ui_badge_jsx",
+      "community": 26,
+      "norm_label": "badge.jsx"
+    },
+    {
+      "label": "Card.jsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Card.jsx",
+      "source_location": "L1",
+      "id": "src_components_ui_card_jsx",
+      "community": 27,
+      "norm_label": "card.jsx"
+    },
+    {
+      "label": "CTA.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/CTA.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_cta_jsx",
+      "community": 8,
+      "norm_label": "cta.jsx"
+    },
+    {
+      "label": "CTA()",
+      "file_type": "code",
+      "source_file": "src/components/home/CTA.jsx",
+      "source_location": "L15",
+      "id": "home_cta_cta",
+      "community": 8,
+      "norm_label": "cta()"
+    },
+    {
+      "label": "TimelineItem.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/TimelineItem.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_timelineitem_jsx",
+      "community": 9,
+      "norm_label": "timelineitem.jsx"
+    },
+    {
+      "label": "TimelineItem()",
+      "file_type": "code",
+      "source_file": "src/components/home/TimelineItem.jsx",
+      "source_location": "L10",
+      "id": "home_timelineitem_timelineitem",
+      "community": 9,
+      "norm_label": "timelineitem()"
+    },
+    {
+      "label": "FeaturedProjects.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/FeaturedProjects.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_featuredprojects_jsx",
+      "community": 1,
+      "norm_label": "featuredprojects.jsx"
+    },
+    {
+      "label": "FeaturedProjects()",
+      "file_type": "code",
+      "source_file": "src/components/home/FeaturedProjects.jsx",
+      "source_location": "L10",
+      "id": "home_featuredprojects_featuredprojects",
+      "community": 1,
+      "norm_label": "featuredprojects()"
+    },
+    {
+      "label": "About.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/About.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_about_jsx",
+      "community": 10,
+      "norm_label": "about.jsx"
+    },
+    {
+      "label": "About()",
+      "file_type": "code",
+      "source_file": "src/components/home/About.jsx",
+      "source_location": "L13",
+      "id": "home_about_about",
+      "community": 10,
+      "norm_label": "about()"
+    },
+    {
+      "label": "Skills.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/Skills.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_skills_jsx",
+      "community": 11,
+      "norm_label": "skills.jsx"
+    },
+    {
+      "label": "Skills()",
+      "file_type": "code",
+      "source_file": "src/components/home/Skills.jsx",
+      "source_location": "L7",
+      "id": "home_skills_skills",
+      "community": 11,
+      "norm_label": "skills()"
+    },
+    {
+      "label": "Experience.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/Experience.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_experience_jsx",
+      "community": 7,
+      "norm_label": "experience.jsx"
+    },
+    {
+      "label": "TimelineItem()",
+      "file_type": "code",
+      "source_file": "src/components/home/Experience.jsx",
+      "source_location": "L13",
+      "id": "home_experience_timelineitem",
+      "community": 7,
+      "norm_label": "timelineitem()"
+    },
+    {
+      "label": "Experience()",
+      "file_type": "code",
+      "source_file": "src/components/home/Experience.jsx",
+      "source_location": "L109",
+      "id": "home_experience_experience",
+      "community": 7,
+      "norm_label": "experience()"
+    },
+    {
+      "label": "Hero.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home/Hero.jsx",
+      "source_location": "L1",
+      "id": "src_components_home_hero_jsx",
+      "community": 12,
+      "norm_label": "hero.jsx"
+    },
+    {
+      "label": "Hero()",
+      "file_type": "code",
+      "source_file": "src/components/home/Hero.jsx",
+      "source_location": "L15",
+      "id": "home_hero_hero",
+      "community": 12,
+      "norm_label": "hero()"
+    },
+    {
+      "label": "Header.jsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Header.jsx",
+      "source_location": "L1",
+      "id": "src_components_layout_header_jsx",
+      "community": 2,
+      "norm_label": "header.jsx"
+    },
+    {
+      "label": "Header()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Header.jsx",
+      "source_location": "L9",
+      "id": "layout_header_header",
+      "community": 2,
+      "norm_label": "header()"
+    },
+    {
+      "label": "Layout.jsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Layout.jsx",
+      "source_location": "L1",
+      "id": "src_components_layout_layout_jsx",
+      "community": 13,
+      "norm_label": "layout.jsx"
+    },
+    {
+      "label": "Layout()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Layout.jsx",
+      "source_location": "L5",
+      "id": "layout_layout_layout",
+      "community": 13,
+      "norm_label": "layout()"
+    },
+    {
+      "label": "Footer.jsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Footer.jsx",
+      "source_location": "L1",
+      "id": "src_components_layout_footer_jsx",
+      "community": 14,
+      "norm_label": "footer.jsx"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Footer.jsx",
+      "source_location": "L17",
+      "id": "layout_footer_footer",
+      "community": 14,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "Navbar.jsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L1",
+      "id": "src_components_layout_navbar_jsx",
+      "community": 2,
+      "norm_label": "navbar.jsx"
+    },
+    {
+      "label": "Navbar()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L9",
+      "id": "layout_navbar_navbar",
+      "community": 2,
+      "norm_label": "navbar()"
+    },
+    {
+      "label": "FeaturedProjects.jsx",
+      "file_type": "code",
+      "source_file": "src/components/projects/FeaturedProjects.jsx",
+      "source_location": "L1",
+      "id": "src_components_projects_featuredprojects_jsx",
+      "community": 1,
+      "norm_label": "featuredprojects.jsx"
+    },
+    {
+      "label": "FeaturedProjects()",
+      "file_type": "code",
+      "source_file": "src/components/projects/FeaturedProjects.jsx",
+      "source_location": "L18",
+      "id": "projects_featuredprojects_featuredprojects",
+      "community": 1,
+      "norm_label": "featuredprojects()"
+    },
+    {
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L1",
+      "id": "src_hooks_index_js",
+      "community": 4,
+      "norm_label": "index.js"
+    },
+    {
+      "label": "useScrollReveal()",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L3",
+      "id": "hooks_index_usescrollreveal",
+      "community": 4,
+      "norm_label": "usescrollreveal()"
+    },
+    {
+      "label": "useScrollPosition()",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L27",
+      "id": "hooks_index_usescrollposition",
+      "community": 4,
+      "norm_label": "usescrollposition()"
+    },
+    {
+      "label": "useMediaQuery()",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L39",
+      "id": "hooks_index_usemediaquery",
+      "community": 4,
+      "norm_label": "usemediaquery()"
+    },
+    {
+      "label": "useLocalStorage()",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L53",
+      "id": "hooks_index_uselocalstorage",
+      "community": 4,
+      "norm_label": "uselocalstorage()"
+    },
+    {
+      "label": "useDebounce()",
+      "file_type": "code",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L80",
+      "id": "hooks_index_usedebounce",
+      "community": 4,
+      "norm_label": "usedebounce()"
+    },
+    {
+      "label": "experience.js",
+      "file_type": "code",
+      "source_file": "src/data/experience.js",
+      "source_location": "L1",
+      "id": "src_data_experience_js",
+      "community": 28,
+      "norm_label": "experience.js"
+    },
+    {
+      "label": "skills.js",
+      "file_type": "code",
+      "source_file": "src/data/skills.js",
+      "source_location": "L1",
+      "id": "src_data_skills_js",
+      "community": 29,
+      "norm_label": "skills.js"
+    },
+    {
+      "label": "resume.js",
+      "file_type": "code",
+      "source_file": "src/data/resume.js",
+      "source_location": "L1",
+      "id": "src_data_resume_js",
+      "community": 30,
+      "norm_label": "resume.js"
+    },
+    {
+      "label": "social.js",
+      "file_type": "code",
+      "source_file": "src/data/social.js",
+      "source_location": "L1",
+      "id": "src_data_social_js",
+      "community": 31,
+      "norm_label": "social.js"
+    },
+    {
+      "label": "projects.js",
+      "file_type": "code",
+      "source_file": "src/data/projects.js",
+      "source_location": "L1",
+      "id": "src_data_projects_js",
+      "community": 1,
+      "norm_label": "projects.js"
+    },
+    {
+      "label": "getProjectById()",
+      "file_type": "code",
+      "source_file": "src/data/projects.js",
+      "source_location": "L256",
+      "id": "data_projects_getprojectbyid",
+      "community": 1,
+      "norm_label": "getprojectbyid()"
+    },
+    {
+      "label": "getProjectsByCategory()",
+      "file_type": "code",
+      "source_file": "src/data/projects.js",
+      "source_location": "L260",
+      "id": "data_projects_getprojectsbycategory",
+      "community": 1,
+      "norm_label": "getprojectsbycategory()"
+    },
+    {
+      "label": "getFeaturedProjects()",
+      "file_type": "code",
+      "source_file": "src/data/projects.js",
+      "source_location": "L265",
+      "id": "data_projects_getfeaturedprojects",
+      "community": 1,
+      "norm_label": "getfeaturedprojects()"
+    },
+    {
+      "label": "blog.js",
+      "file_type": "code",
+      "source_file": "src/data/blog.js",
+      "source_location": "L1",
+      "id": "src_data_blog_js",
+      "community": 0,
+      "norm_label": "blog.js"
+    },
+    {
+      "label": "getPostBySlug()",
+      "file_type": "code",
+      "source_file": "src/data/blog.js",
+      "source_location": "L401",
+      "id": "data_blog_getpostbyslug",
+      "community": 0,
+      "norm_label": "getpostbyslug()"
+    },
+    {
+      "label": "getPostsByCategory()",
+      "file_type": "code",
+      "source_file": "src/data/blog.js",
+      "source_location": "L405",
+      "id": "data_blog_getpostsbycategory",
+      "community": 0,
+      "norm_label": "getpostsbycategory()"
+    },
+    {
+      "label": "getFeaturedPosts()",
+      "file_type": "code",
+      "source_file": "src/data/blog.js",
+      "source_location": "L410",
+      "id": "data_blog_getfeaturedposts",
+      "community": 0,
+      "norm_label": "getfeaturedposts()"
+    },
+    {
+      "label": "getRelatedPosts()",
+      "file_type": "code",
+      "source_file": "src/data/blog.js",
+      "source_location": "L414",
+      "id": "data_blog_getrelatedposts",
+      "community": 0,
+      "norm_label": "getrelatedposts()"
+    },
+    {
+      "label": "Blog.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/Blog.jsx",
+      "source_location": "L1",
+      "id": "src_pages_blog_jsx",
+      "community": 15,
+      "norm_label": "blog.jsx"
+    },
+    {
+      "label": "Blog()",
+      "file_type": "code",
+      "source_file": "src/pages/Blog.jsx",
+      "source_location": "L11",
+      "id": "pages_blog_blog",
+      "community": 15,
+      "norm_label": "blog()"
+    },
+    {
+      "label": "NotFound.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/NotFound.jsx",
+      "source_location": "L1",
+      "id": "src_pages_notfound_jsx",
+      "community": 16,
+      "norm_label": "notfound.jsx"
+    },
+    {
+      "label": "NotFound()",
+      "file_type": "code",
+      "source_file": "src/pages/NotFound.jsx",
+      "source_location": "L5",
+      "id": "pages_notfound_notfound",
+      "community": 16,
+      "norm_label": "notfound()"
+    },
+    {
+      "label": "Projects.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/Projects.jsx",
+      "source_location": "L1",
+      "id": "src_pages_projects_jsx",
+      "community": 17,
+      "norm_label": "projects.jsx"
+    },
+    {
+      "label": "Projects()",
+      "file_type": "code",
+      "source_file": "src/pages/Projects.jsx",
+      "source_location": "L20",
+      "id": "pages_projects_projects",
+      "community": 17,
+      "norm_label": "projects()"
+    },
+    {
+      "label": "BlogPost.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L1",
+      "id": "src_pages_blogpost_jsx",
+      "community": 0,
+      "norm_label": "blogpost.jsx"
+    },
+    {
+      "label": "BlogPost()",
+      "file_type": "code",
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L8",
+      "id": "pages_blogpost_blogpost",
+      "community": 0,
+      "norm_label": "blogpost()"
+    },
+    {
+      "label": "Contact.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/Contact.jsx",
+      "source_location": "L1",
+      "id": "src_pages_contact_jsx",
+      "community": 2,
+      "norm_label": "contact.jsx"
+    },
+    {
+      "label": "Contact()",
+      "file_type": "code",
+      "source_file": "src/pages/Contact.jsx",
+      "source_location": "L21",
+      "id": "pages_contact_contact",
+      "community": 2,
+      "norm_label": "contact()"
+    },
+    {
+      "label": "Resume.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L1",
+      "id": "src_pages_resume_jsx",
+      "community": 5,
+      "norm_label": "resume.jsx"
+    },
+    {
+      "label": "SkillBar()",
+      "file_type": "code",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L17",
+      "id": "pages_resume_skillbar",
+      "community": 5,
+      "norm_label": "skillbar()"
+    },
+    {
+      "label": "SkillCategory()",
+      "file_type": "code",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L28",
+      "id": "pages_resume_skillcategory",
+      "community": 5,
+      "norm_label": "skillcategory()"
+    },
+    {
+      "label": "TimelineItem()",
+      "file_type": "code",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L52",
+      "id": "pages_resume_timelineitem",
+      "community": 5,
+      "norm_label": "timelineitem()"
+    },
+    {
+      "label": "Resume()",
+      "file_type": "code",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L140",
+      "id": "pages_resume_resume",
+      "community": 5,
+      "norm_label": "resume()"
+    },
+    {
+      "label": "Home.jsx",
+      "file_type": "code",
+      "source_file": "src/pages/Home.jsx",
+      "source_location": "L1",
+      "id": "src_pages_home_jsx",
+      "community": 18,
+      "norm_label": "home.jsx"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "src/pages/Home.jsx",
+      "source_location": "L9",
+      "id": "pages_home_home",
+      "community": 18,
+      "norm_label": "home()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "src_app_jsx",
+      "_tgt": "src_app_animatedroutes",
+      "source": "src_app_jsx",
+      "target": "src_app_animatedroutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "src_app_jsx",
+      "_tgt": "src_app_app",
+      "source": "src_app_jsx",
+      "target": "src_app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_context_themecontext_jsx",
+      "_tgt": "context_themecontext_getinitialtheme",
+      "source": "src_context_themecontext_jsx",
+      "target": "context_themecontext_getinitialtheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "src_context_themecontext_jsx",
+      "_tgt": "context_themecontext_themeprovider",
+      "source": "src_context_themecontext_jsx",
+      "target": "context_themecontext_themeprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/context/ThemeContext.jsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "src_context_themecontext_jsx",
+      "_tgt": "context_themecontext_usetheme",
+      "source": "src_context_themecontext_jsx",
+      "target": "context_themecontext_usetheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/ui/ThemeToggle.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_src": "ui_themetoggle_themetoggle",
+      "_tgt": "context_themecontext_usetheme",
+      "source": "context_themecontext_usetheme",
+      "target": "ui_themetoggle_themetoggle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "src_utils_utils_js",
+      "_tgt": "utils_utils_cn",
+      "source": "src_utils_utils_js",
+      "target": "utils_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_utils_utils_js",
+      "_tgt": "utils_utils_formatdate",
+      "source": "src_utils_utils_js",
+      "target": "utils_utils_formatdate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "src_utils_utils_js",
+      "_tgt": "utils_utils_getreadingtime",
+      "source": "src_utils_utils_js",
+      "target": "utils_utils_getreadingtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "src_utils_utils_js",
+      "_tgt": "utils_utils_slugify",
+      "source": "src_utils_utils_js",
+      "target": "utils_utils_slugify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/utils/utils.js",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "src_utils_utils_js",
+      "_tgt": "utils_utils_truncate",
+      "source": "src_utils_utils_js",
+      "target": "utils_utils_truncate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/layout/Header.jsx",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "layout_header_header",
+      "_tgt": "utils_utils_cn",
+      "source": "utils_utils_cn",
+      "target": "layout_header_header"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "layout_navbar_navbar",
+      "_tgt": "utils_utils_cn",
+      "source": "utils_utils_cn",
+      "target": "layout_navbar_navbar"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/pages/Contact.jsx",
+      "source_location": "L226",
+      "weight": 1.0,
+      "_src": "pages_contact_contact",
+      "_tgt": "utils_utils_cn",
+      "source": "utils_utils_cn",
+      "target": "pages_contact_contact"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "pages_blogpost_blogpost",
+      "_tgt": "utils_utils_formatdate",
+      "source": "utils_utils_formatdate",
+      "target": "pages_blogpost_blogpost"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_src": "pages_blogpost_blogpost",
+      "_tgt": "utils_utils_getreadingtime",
+      "source": "utils_utils_getreadingtime",
+      "target": "pages_blogpost_blogpost"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/ThemeToggle.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_ui_themetoggle_jsx",
+      "_tgt": "ui_themetoggle_themetoggle",
+      "source": "src_components_ui_themetoggle_jsx",
+      "target": "ui_themetoggle_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/CTA.jsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "src_components_home_cta_jsx",
+      "_tgt": "home_cta_cta",
+      "source": "src_components_home_cta_jsx",
+      "target": "home_cta_cta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TimelineItem.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "src_components_home_timelineitem_jsx",
+      "_tgt": "home_timelineitem_timelineitem",
+      "source": "src_components_home_timelineitem_jsx",
+      "target": "home_timelineitem_timelineitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/FeaturedProjects.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "src_components_home_featuredprojects_jsx",
+      "_tgt": "home_featuredprojects_featuredprojects",
+      "source": "src_components_home_featuredprojects_jsx",
+      "target": "home_featuredprojects_featuredprojects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/home/FeaturedProjects.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "home_featuredprojects_featuredprojects",
+      "_tgt": "data_projects_getfeaturedprojects",
+      "source": "home_featuredprojects_featuredprojects",
+      "target": "data_projects_getfeaturedprojects"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/About.jsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "src_components_home_about_jsx",
+      "_tgt": "home_about_about",
+      "source": "src_components_home_about_jsx",
+      "target": "home_about_about",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/Skills.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "src_components_home_skills_jsx",
+      "_tgt": "home_skills_skills",
+      "source": "src_components_home_skills_jsx",
+      "target": "home_skills_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/Experience.jsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "src_components_home_experience_jsx",
+      "_tgt": "home_experience_timelineitem",
+      "source": "src_components_home_experience_jsx",
+      "target": "home_experience_timelineitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/Experience.jsx",
+      "source_location": "L109",
+      "weight": 1.0,
+      "_src": "src_components_home_experience_jsx",
+      "_tgt": "home_experience_experience",
+      "source": "src_components_home_experience_jsx",
+      "target": "home_experience_experience",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/Hero.jsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "src_components_home_hero_jsx",
+      "_tgt": "home_hero_hero",
+      "source": "src_components_home_hero_jsx",
+      "target": "home_hero_hero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Header.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_components_layout_header_jsx",
+      "_tgt": "layout_header_header",
+      "source": "src_components_layout_header_jsx",
+      "target": "layout_header_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Layout.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_layout_layout_jsx",
+      "_tgt": "layout_layout_layout",
+      "source": "src_components_layout_layout_jsx",
+      "target": "layout_layout_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.jsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "src_components_layout_footer_jsx",
+      "_tgt": "layout_footer_footer",
+      "source": "src_components_layout_footer_jsx",
+      "target": "layout_footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_components_layout_navbar_jsx",
+      "_tgt": "layout_navbar_navbar",
+      "source": "src_components_layout_navbar_jsx",
+      "target": "layout_navbar_navbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projects/FeaturedProjects.jsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "src_components_projects_featuredprojects_jsx",
+      "_tgt": "projects_featuredprojects_featuredprojects",
+      "source": "src_components_projects_featuredprojects_jsx",
+      "target": "projects_featuredprojects_featuredprojects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/components/projects/FeaturedProjects.jsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "projects_featuredprojects_featuredprojects",
+      "_tgt": "data_projects_getfeaturedprojects",
+      "source": "projects_featuredprojects_featuredprojects",
+      "target": "data_projects_getfeaturedprojects"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "src_hooks_index_js",
+      "_tgt": "hooks_index_usescrollreveal",
+      "source": "src_hooks_index_js",
+      "target": "hooks_index_usescrollreveal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "src_hooks_index_js",
+      "_tgt": "hooks_index_usescrollposition",
+      "source": "src_hooks_index_js",
+      "target": "hooks_index_usescrollposition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_src": "src_hooks_index_js",
+      "_tgt": "hooks_index_usemediaquery",
+      "source": "src_hooks_index_js",
+      "target": "hooks_index_usemediaquery",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_src": "src_hooks_index_js",
+      "_tgt": "hooks_index_uselocalstorage",
+      "source": "src_hooks_index_js",
+      "target": "hooks_index_uselocalstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/hooks/index.js",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_src": "src_hooks_index_js",
+      "_tgt": "hooks_index_usedebounce",
+      "source": "src_hooks_index_js",
+      "target": "hooks_index_usedebounce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.js",
+      "source_location": "L256",
+      "weight": 1.0,
+      "_src": "src_data_projects_js",
+      "_tgt": "data_projects_getprojectbyid",
+      "source": "src_data_projects_js",
+      "target": "data_projects_getprojectbyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.js",
+      "source_location": "L260",
+      "weight": 1.0,
+      "_src": "src_data_projects_js",
+      "_tgt": "data_projects_getprojectsbycategory",
+      "source": "src_data_projects_js",
+      "target": "data_projects_getprojectsbycategory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/projects.js",
+      "source_location": "L265",
+      "weight": 1.0,
+      "_src": "src_data_projects_js",
+      "_tgt": "data_projects_getfeaturedprojects",
+      "source": "src_data_projects_js",
+      "target": "data_projects_getfeaturedprojects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/blog.js",
+      "source_location": "L401",
+      "weight": 1.0,
+      "_src": "src_data_blog_js",
+      "_tgt": "data_blog_getpostbyslug",
+      "source": "src_data_blog_js",
+      "target": "data_blog_getpostbyslug",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/blog.js",
+      "source_location": "L405",
+      "weight": 1.0,
+      "_src": "src_data_blog_js",
+      "_tgt": "data_blog_getpostsbycategory",
+      "source": "src_data_blog_js",
+      "target": "data_blog_getpostsbycategory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/blog.js",
+      "source_location": "L410",
+      "weight": 1.0,
+      "_src": "src_data_blog_js",
+      "_tgt": "data_blog_getfeaturedposts",
+      "source": "src_data_blog_js",
+      "target": "data_blog_getfeaturedposts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/blog.js",
+      "source_location": "L414",
+      "weight": 1.0,
+      "_src": "src_data_blog_js",
+      "_tgt": "data_blog_getrelatedposts",
+      "source": "src_data_blog_js",
+      "target": "data_blog_getrelatedposts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/blog.js",
+      "source_location": "L415",
+      "weight": 1.0,
+      "_src": "data_blog_getrelatedposts",
+      "_tgt": "data_blog_getpostbyslug",
+      "source": "data_blog_getpostbyslug",
+      "target": "data_blog_getrelatedposts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "pages_blogpost_blogpost",
+      "_tgt": "data_blog_getpostbyslug",
+      "source": "data_blog_getpostbyslug",
+      "target": "pages_blogpost_blogpost"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "pages_blogpost_blogpost",
+      "_tgt": "data_blog_getrelatedposts",
+      "source": "data_blog_getrelatedposts",
+      "target": "pages_blogpost_blogpost"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Blog.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_pages_blog_jsx",
+      "_tgt": "pages_blog_blog",
+      "source": "src_pages_blog_jsx",
+      "target": "pages_blog_blog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/NotFound.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_pages_notfound_jsx",
+      "_tgt": "pages_notfound_notfound",
+      "source": "src_pages_notfound_jsx",
+      "target": "pages_notfound_notfound",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Projects.jsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "src_pages_projects_jsx",
+      "_tgt": "pages_projects_projects",
+      "source": "src_pages_projects_jsx",
+      "target": "pages_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/BlogPost.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_pages_blogpost_jsx",
+      "_tgt": "pages_blogpost_blogpost",
+      "source": "src_pages_blogpost_jsx",
+      "target": "pages_blogpost_blogpost",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Contact.jsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "src_pages_contact_jsx",
+      "_tgt": "pages_contact_contact",
+      "source": "src_pages_contact_jsx",
+      "target": "pages_contact_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "src_pages_resume_jsx",
+      "_tgt": "pages_resume_skillbar",
+      "source": "src_pages_resume_jsx",
+      "target": "pages_resume_skillbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "src_pages_resume_jsx",
+      "_tgt": "pages_resume_skillcategory",
+      "source": "src_pages_resume_jsx",
+      "target": "pages_resume_skillcategory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_src": "src_pages_resume_jsx",
+      "_tgt": "pages_resume_timelineitem",
+      "source": "src_pages_resume_jsx",
+      "target": "pages_resume_timelineitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Resume.jsx",
+      "source_location": "L140",
+      "weight": 1.0,
+      "_src": "src_pages_resume_jsx",
+      "_tgt": "pages_resume_resume",
+      "source": "src_pages_resume_jsx",
+      "target": "pages_resume_resume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Home.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_pages_home_jsx",
+      "_tgt": "pages_home_home",
+      "source": "src_pages_home_jsx",
+      "target": "pages_home_home",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
