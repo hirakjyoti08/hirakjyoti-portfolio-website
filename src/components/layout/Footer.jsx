@@ -21,8 +21,8 @@ export default function Footer() {
   
   return (
     <footer className="bg-white dark:bg-dark-950 border-t border-dark-200 dark:border-dark-900" role="contentinfo">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 lg:gap-12">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 xl:px-20 py-12 lg:py-16">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(280px,1fr)_minmax(0,2.25fr)] lg:gap-14">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -59,14 +59,14 @@ export default function Footer() {
             </div>
           </motion.div>
           
-          <div className="grid grid-cols-3 gap-8">
+          <div className="grid w-full grid-cols-1 gap-10 sm:grid-cols-3 sm:gap-12 xl:gap-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Navigation</h3>
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Navigation</h3>
               <ul className="space-y-3">
                 {footerLinks.nav.map((link) => (
                   <li key={link.href}>
@@ -87,7 +87,7 @@ export default function Footer() {
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Connect</h3>
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Connect</h3>
               <ul className="space-y-3">
                 {socialLinks.map((social) => {
                   const Icon = iconMap[social.icon];
@@ -114,7 +114,7 @@ export default function Footer() {
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Legal</h3>
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Legal</h3>
               <ul className="space-y-3">
                 {footerLinks.legal.map((link) => (
                   <li key={link.href}>

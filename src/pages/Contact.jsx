@@ -4,7 +4,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { Mail, Send, CheckCircle, AlertCircle, Loader2, MapPin, Phone, GitBranch, GitFork, MessageSquare, X, Video } from 'lucide-react';
+import { Mail, Send, CheckCircle, AlertCircle, Loader2, MapPin, Phone, GitBranch, GitFork, MessageSquare, X, Video, Terminal } from 'lucide-react';
 import { socialLinks } from '../data/social';
 import { cn } from '../utils/utils';
 import Button from '../components/ui/Button';
@@ -17,6 +17,7 @@ const iconMap = {
   GitFork,
   Mail,
   Youtube: Video,
+  Terminal,
 };
 
 const contactSchema = z.object({
