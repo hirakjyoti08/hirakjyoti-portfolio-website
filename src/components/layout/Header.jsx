@@ -5,6 +5,7 @@ import { Menu, X, ChevronDown } from 'lucide-react';
 import ThemeToggle from '../ui/ThemeToggle';
 import { navLinks } from '../../data/social';
 import { cn } from '../../utils/utils';
+import { resumeData } from '../../data/resume';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -43,8 +44,10 @@ export default function Header() {
             className="flex items-center gap-2 text-xl font-bold text-dark-900 dark:text-dark-100 hover:opacity-80 transition-opacity"
             aria-label="Go to homepage"
           >
-            <span className="text-primary-600 dark:text-primary-400">AC</span>
-            <span className="hidden sm:block">Alex Chen</span>
+            <span className="text-primary-600 dark:text-primary-400">
+              {resumeData.personal.name.split(' ').map(n => n[0]).join('')}
+            </span>
+            <span className="hidden sm:block">{resumeData.personal.name}</span>
           </Link>
           
           <div className="hidden lg:flex items-center gap-8">
@@ -67,11 +70,11 @@ export default function Header() {
             <ThemeToggle size="sm" />
           </div>
           
-          <div className="flex items-center gap-4 lg:hidden">
-            <ThemeToggle size="sm" />
+          <div className="flex items-center gap-3 lg:hidden">
+            <ThemeToggle size="sm" className="min-h-[44px] min-w-[44px] flex items-center justify-center" />
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg text-dark-600 dark:text-dark-400 hover:bg-dark-100 dark:hover:bg-dark-800 transition-colors"
+              className="p-3 rounded-lg text-dark-600 dark:text-dark-400 hover:bg-dark-100 dark:hover:bg-dark-800 transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
               aria-label={isOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isOpen}
             >
@@ -94,7 +97,7 @@ export default function Header() {
                     key={link.href}
                     to={link.href}
                     className={cn(
-                      'block px-4 py-3 rounded-lg text-base font-medium transition-colors',
+                      'block px-4 py-4 rounded-lg text-base font-medium transition-colors min-h-[44px] flex items-center',
                       'text-dark-600 dark:text-dark-400',
                       'hover:bg-dark-100 dark:hover:bg-dark-800',
                       'hover:text-primary-600 dark:hover:text-primary-400',

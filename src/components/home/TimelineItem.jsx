@@ -91,7 +91,9 @@ export default function TimelineItem({ item, index, isLast, type }) {
         )}
         
         {item.focus && (
-          <p className="text-sm text-dark-600 dark:text-dark-400 mt-3 italic">Focus: {item.focus}</p>
+          <p className="text-sm text-dark-600 dark:text-dark-400 mt-3 italic">
+            {type === 'education' ? 'Branch' : 'Focus'}: {item.focus}
+          </p>
         )}
         
         {item.gpa && (

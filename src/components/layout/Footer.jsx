@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { GitBranch, GitFork, Send, Mail, Code, ExternalLink, Phone } from 'lucide-react';
+import { GitBranch, GitFork, Send, Mail, Code, ExternalLink, Phone, Video } from 'lucide-react';
 import { socialLinks, footerLinks } from '../../data/social';
 import { cn } from '../../utils/utils';
 
@@ -12,6 +12,7 @@ const iconMap = {
   Code,
   ExternalLink,
   Phone,
+  Youtube: Video,
 };
 
 export default function Footer() {
@@ -20,11 +21,11 @@ export default function Footer() {
   return (
     <footer className="bg-white dark:bg-dark-950 border-t border-dark-200 dark:border-dark-900" role="contentinfo">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 lg:gap-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: false }}
             transition={{ duration: 0.5 }}
             className="lg:col-span-1"
           >
@@ -32,7 +33,8 @@ export default function Footer() {
               Hirakjyoti Talukdar
             </Link>
             <p className="text-dark-600 dark:text-dark-400 text-sm leading-relaxed mb-6">
-              Senior Full Stack Developer building scalable web applications with React, Node.js, and cloud technologies.
+              Code. Learn. Build. Repeat<br />
+              Built with passion, curiosity, and countless cups of coffee.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => {
@@ -56,80 +58,82 @@ export default function Footer() {
             </div>
           </motion.div>
           
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-          >
-            <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Navigation</h3>
-            <ul className="space-y-3">
-              {footerLinks.nav.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    to={link.href}
-                    className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-          
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-          >
-            <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Connect</h3>
-            <ul className="space-y-3">
-              {socialLinks.map((social) => {
-                const Icon = iconMap[social.icon];
-                return (
-                  <li key={social.name}>
-                    <a
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+          <div className="grid grid-cols-3 gap-8">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+            >
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Navigation</h3>
+              <ul className="space-y-3">
+                {footerLinks.nav.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      to={link.href}
+                      className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
                     >
-                      <Icon className="w-4 h-4" aria-hidden="true" />
-                      {social.name}
-                    </a>
+                      {link.label}
+                    </Link>
                   </li>
-                );
-              })}
-            </ul>
-          </motion.div>
-          
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-          >
-            <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Legal</h3>
-            <ul className="space-y-3">
-              {footerLinks.legal.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    to={link.href}
-                    className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
+                ))}
+              </ul>
+            </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Connect</h3>
+              <ul className="space-y-3">
+                {socialLinks.map((social) => {
+                  const Icon = iconMap[social.icon];
+                  return (
+                    <li key={social.name}>
+                      <a
+                        href={social.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-2 text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                      >
+                        <Icon className="w-4 h-4" aria-hidden="true" />
+                        {social.name}
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: false }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+            >
+              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4">Legal</h3>
+              <ul className="space-y-3">
+                {footerLinks.legal.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      to={link.href}
+                      className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+          </div>
         </div>
         
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
+          viewport={{ once: false }}
           transition={{ duration: 0.5, delay: 0.4 }}
           className="mt-12 pt-8 border-t border-dark-200 dark:border-dark-800"
         >

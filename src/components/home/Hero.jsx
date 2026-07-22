@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { ArrowRight, GitBranch, Code, Terminal, Rocket } from 'lucide-react';
 import Button from '../ui/Button';
 import { fadeInUp, staggerContainer, staggerItem } from '../../utils/animations';
+import { useMediaQuery } from '../../hooks/useMediaQuery';
 
 const roles = [
   'MTech CSE @ NIT Delhi',
@@ -14,6 +15,8 @@ const roles = [
 
 export default function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const isMobile = useMediaQuery('(max-width: 768px)');
+  const isTablet = useMediaQuery('(max-width: 1024px)');
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -23,12 +26,13 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 lg:pt-20">
+    <section className="relative min-h-screen flex items-start justify-center overflow-hidden pt-14 lg:pt-20">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           <motion.div
-            initial={false}
+            initial={{ opacity: 0, y: 60 }}
             animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
             variants={staggerContainer}
             className="text-center lg:text-left"
           >
@@ -45,7 +49,7 @@ export default function Hero() {
             
             <motion.h1
               variants={staggerItem}
-              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight text-dark-900 dark:text-dark-100 leading-tight mb-6"
+              className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-dark-900 dark:text-dark-100 leading-tight mb-6"
             >
               Hi, I&apos;m <span className="gradient-text">Hirakjyoti Talukdar</span>
             </motion.h1>
@@ -54,7 +58,7 @@ export default function Hero() {
               variants={staggerItem}
               className="h-20 mb-8"
             >
-              <span className="text-xl sm:text-2xl lg:text-3xl font-medium text-dark-600 dark:text-dark-400 relative h-20">
+              <span className="text-base sm:text-xl lg:text-2xl font-medium text-dark-600 dark:text-dark-400 relative h-20">
                 <AnimatePresence mode="wait">
                   <motion.span
                     key={currentIndex}
@@ -72,14 +76,14 @@ export default function Hero() {
             
             <motion.p
               variants={staggerItem}
-              className="text-lg sm:text-xl text-dark-600 dark:text-dark-400 max-w-xl mx-auto lg:mx-0 mb-12 leading-relaxed"
+              className="text-base sm:text-lg text-dark-600 dark:text-dark-400 max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed"
             >
               I build scalable AI-powered applications, distributed systems, and developer tools with a focus on performance and real-world impact.
             </motion.p>
             
             <motion.div
               variants={staggerItem}
-              className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+              className="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start"
             >
               <Button size="lg" leftIcon={<Code className="w-5 h-5" />} rightIcon={<ArrowRight className="w-5 h-5" />} href="/projects">
                 View Projects
@@ -91,7 +95,7 @@ export default function Hero() {
             
             <motion.div
               variants={staggerItem}
-              className="flex flex-wrap items-center justify-center lg:justify-start gap-8 mt-12 text-sm text-dark-500 dark:text-dark-400"
+              className="flex flex-wrap items-center justify-center lg:justify-start gap-6 mt-12 text-sm text-dark-500 dark:text-dark-400"
             >
               <div className="flex items-center gap-2">
                 <Rocket className="w-5 h-5 text-primary-500" />
@@ -107,18 +111,18 @@ export default function Hero() {
               </div>
             </motion.div>
           </motion.div>
-          
+
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.5, duration: 0.6 }}
+            initial={{ opacity: 0, y: 60, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ delay: 0.3, duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
             className="relative"
           >
             <div className="relative">
-              <div className="aspect-square max-w-md mx-auto relative">
+              <div className="aspect-square max-w-full sm:max-w-md mx-auto relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary-500/20 to-purple-500/20 rounded-3xl blur-2xl" />
-                <div className="relative bg-white dark:bg-dark-900 rounded-3xl border border-dark-200 dark:border-dark-800 p-8 shadow-2xl">
-                  <div className="space-y-4 font-mono text-sm">
+                <div className="relative bg-white dark:bg-dark-900 rounded-3xl border border-dark-200 dark:border-dark-800 p-6 sm:p-8 shadow-2xl overflow-hidden">
+                  <div className="space-y-4 font-mono text-xs sm:text-sm">
                     <div className="flex items-center gap-3 text-dark-500 dark:text-dark-400">
                       <div className="flex gap-1.5">
                         <div className="w-3 h-3 rounded-full bg-red-500" />
@@ -173,24 +177,60 @@ export default function Hero() {
             </div>
           </motion.div>
         </div>
-        
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 2, duration: 0.5 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
-        >
+
+{/* Centered Dynamic Scroll Indicator */}
+        {!isTablet && (
           <motion.div
-            animate={{ y: [0, 10, 0] }}
-            transition={{ duration: 2, repeat: Infinity }}
-            className="flex flex-col items-center gap-2 text-dark-400 dark:text-dark-500"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.5, duration: 0.8, ease: 'easeOut' }}
+            className="absolute bottom-10 left-1/2 -translate-x-1/2 mobile-hidden"
           >
-            <span className="text-xs uppercase tracking-wider">Scroll to explore</span>
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-            </svg>
+            <motion.div
+              animate={{
+                y: [0, 12, 0],
+                opacity: [0.6, 1, 0.6],
+              }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+              className="flex flex-col items-center gap-3 text-dark-500 dark:text-dark-400"
+            >
+              <motion.span
+                className="text-xs uppercase tracking-widest font-medium opacity-70"
+                animate={{ letterSpacing: ['0.2em', '0.4em', '0.2em'] }}
+                transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+              >
+                Scroll
+              </motion.span>
+              <motion.div className="relative">
+                <motion.div
+                  className="absolute left-1/2 -translate-x-1/2 w-px h-8 bg-gradient-to-b from-primary-500/60 to-transparent"
+                  animate={{ scaleY: [0, 1, 0], opacity: [0, 1, 0] }}
+                  transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+                />
+                <motion.svg
+                  className="w-7 h-7 text-primary-500 drop-shadow-[0_4px_12px_rgba(14,165,233,0.4)]"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  animate={{
+                    y: [0, 8, 0],
+                    rotate: [0, 3, -3, 0],
+                  }}
+                  transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 5v14M19 12l-7 7-7-7" />
+                </motion.svg>
+              </motion.div>
+              <motion.span
+                className="text-[10px] uppercase tracking-widest font-light opacity-50"
+                animate={{ opacity: [0.3, 0.8, 0.3] }}
+                transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+              >
+                Explore
+              </motion.span>
+            </motion.div>
           </motion.div>
-        </motion.div>
+        )}
       </div>
     </section>
   );

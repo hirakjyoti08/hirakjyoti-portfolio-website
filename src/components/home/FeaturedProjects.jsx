@@ -16,7 +16,7 @@ export default function FeaturedProjects() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: false }}
           transition={{ duration: 0.6 }}
           className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12"
         >

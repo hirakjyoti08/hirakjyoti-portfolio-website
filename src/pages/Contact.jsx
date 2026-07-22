@@ -4,17 +4,19 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { Mail, Send, CheckCircle, AlertCircle, Loader2, MapPin, Phone, GitBranch, GitFork, MessageSquare, X } from 'lucide-react';
+import { Mail, Send, CheckCircle, AlertCircle, Loader2, MapPin, Phone, GitBranch, GitFork, MessageSquare, X, Video } from 'lucide-react';
 import { socialLinks } from '../data/social';
 import { cn } from '../utils/utils';
 import Button from '../components/ui/Button';
 import Input from '../components/ui/Input';
 import Badge from '../components/ui/Badge';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 
 const iconMap = {
   GitBranch,
   GitFork,
   Mail,
+  Youtube: Video,
 };
 
 const contactSchema = z.object({
@@ -42,6 +44,7 @@ function FloatingBlob({ style, className }) {
 export default function Contact() {
   const [submitStatus, setSubmitStatus] = useState('idle');
   const [toast, setToast] = useState(null);
+  const isMobile = useMediaQuery({ maxWidth: 767 });
   
   const {
     register,
@@ -65,9 +68,9 @@ export default function Contact() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          service_id: 'service_portfolio',
-          template_id: 'template_contact',
-          user_id: 'YOUR_EMAILJS_USER_ID',
+          service_id: import.meta.env.VITE_EMAILJS_SERVICE_ID,
+          template_id: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+          user_id: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
           template_params: {
             from_name: data.name,
             from_email: data.email,
@@ -101,45 +104,49 @@ export default function Contact() {
       <section className="min-h-screen bg-white dark:bg-dark-950 pt-32 relative overflow-hidden">
         {/* Background decoration */}
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5" />
-        <FloatingBlob style={{ top: '10%', left: '5%', width: '400px', height: '400px', background: 'linear-gradient(135deg, #0ea5e9, #a855f7)' }} />
-        <FloatingBlob style={{ bottom: '15%', right: '8%', width: '300px', height: '300px', background: 'linear-gradient(135deg, #a855f7, #ec4899)' }} />
-        <FloatingBlob style={{ top: '50%', left: '50%', transform: 'translate(-50%, -50%)', width: '500px', height: '500px', background: 'linear-gradient(135deg, #0ea5e9, #a855f7)', opacity: 0.05 }} className="rounded-full" />
+        {!isMobile && (
+          <>
+            <FloatingBlob style={{ top: '10%', left: '5%', width: '400px', height: '400px', background: 'linear-gradient(135deg, #0ea5e9, #a855f7)' }} />
+            <FloatingBlob style={{ bottom: '15%', right: '8%', width: '300px', height: '300px', background: 'linear-gradient(135deg, #a855f7, #ec4899)' }} />
+            <FloatingBlob style={{ top: '50%', left: '50%', transform: 'translate(-50%, -50%)', width: '500px', height: '500px', background: 'linear-gradient(135deg, #0ea5e9, #a855f7)', opacity: 0.05 }} className="rounded-full" />
+          </>
+        )}
         
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="max-w-3xl mx-auto text-center mb-16"
+            className="max-w-3xl mx-auto text-center mb-12 sm:mb-16"
           >
-            <h1 className="text-4xl sm:text-5xl font-bold text-dark-900 dark:text-dark-100 mb-4">Get In Touch</h1>
-            <p className="text-lg text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
+            <h1 className="text-3xl sm:text-4xl font-bold text-dark-900 dark:text-dark-100 mb-4">Get In Touch</h1>
+            <p className="text-base sm:text-lg text-dark-600 dark:text-dark-400 max-w-2xl mx-auto">
               Have a project in mind or just want to say hello? I'd love to hear from you. 
               Fill out the form or reach out through any of the channels below.
             </p>
           </motion.div>
           
-          <div className="grid lg:grid-cols-3 gap-8 lg:gap-12">
+          <div className="grid lg:grid-cols-3 gap-6 lg:gap-12">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
-              className="lg:col-span-1 space-y-8"
+              className="lg:col-span-1 space-y-6"
             >
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 }}
-                className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-6"
+                className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-5 sm:p-6"
               >
-                <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-6 flex items-center gap-2">
+                <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-5 flex items-center gap-2">
                   <Mail className="w-5 h-5 text-primary-600 dark:text-primary-400" />
                   Contact Information
                 </h3>
-                <div className="space-y-6">
+                <div className="space-y-5">
                   <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400">
-                      <Mail className="w-6 h-6" />
+                    <div className="flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400">
+                      <Mail className="w-5 h-5 sm:w-6 sm:h-6" />
                     </div>
                     <div>
                       <p className="text-sm text-dark-500 dark:text-dark-400">Email</p>
@@ -149,12 +156,12 @@ export default function Contact() {
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400">
-                      <MapPin className="w-6 h-6" />
+                    <div className="flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400">
+                      <MapPin className="w-5 h-5 sm:w-6 sm:h-6" />
                     </div>
                     <div>
                       <p className="text-sm text-dark-500 dark:text-dark-400">Location</p>
-                      <p className="text-dark-900 dark:text-dark-100">New Delhi, India (Remote)</p>
+                      <p className="text-dark-900 dark:text-dark-100">New Delhi, India</p>
                     </div>
                   </div>
                 </div>
@@ -164,13 +171,13 @@ export default function Contact() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
-                className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-6"
+                className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-5 sm:p-6"
               >
                 <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 flex items-center gap-2">
                   <GitBranch className="w-5 h-5 text-primary-600 dark:text-primary-400" />
                   Social Links
                 </h3>
-                <div className="space-y-3">
+                <div className="space-y-2">
                   {socialLinks.map((social) => {
                 const Icon = iconMap[social.icon];
                 return (
@@ -182,11 +189,11 @@ export default function Contact() {
                     className={cn(
                       'flex items-center gap-4 p-3 rounded-xl bg-dark-50 dark:bg-dark-800',
                       'hover:bg-primary-50 dark:hover:bg-primary-900/20',
-                      'transition-colors group'
+                      'transition-colors group min-h-[44px]'
                     )}
                     aria-label={social.label}
                   >
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400 group-hover:scale-110 transition-transform">
+                    <div className="flex-shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400 group-hover:scale-110 transition-transform">
                       {Icon && <Icon className="w-5 h-5" />}
                     </div>
                     <span className="font-medium text-dark-900 dark:text-dark-100 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
@@ -202,7 +209,7 @@ export default function Contact() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3 }}
-                className="bg-gradient-to-br from-primary-600 to-primary-800 rounded-2xl p-6 text-white"
+                className="bg-gradient-to-br from-primary-600 to-primary-800 rounded-2xl p-5 sm:p-6 text-white"
               >
                 <h3 className="font-semibold text-lg mb-2">Prefer Email?</h3>
                 <p className="text-primary-100 mb-4">
@@ -222,8 +229,8 @@ export default function Contact() {
               transition={{ duration: 0.6 }}
               className="lg:col-span-2"
             >
-              <div className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-6 sm:p-8">
-                <h2 className="text-2xl font-bold text-dark-900 dark:text-dark-100 mb-6">Send a Message</h2>
+              <div className="bg-white dark:bg-dark-900 rounded-2xl border border-dark-200 dark:border-dark-800 p-5 sm:p-8">
+                <h2 className="text-xl sm:text-2xl font-bold text-dark-900 dark:text-dark-100 mb-6">Send a Message</h2>
                 
                 <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
                   <div className="grid sm:grid-cols-2 gap-5">
@@ -261,7 +268,7 @@ export default function Contact() {
                         'w-full px-4 py-3 rounded-lg border bg-white dark:bg-dark-800',
                         'text-dark-900 dark:text-dark-100 placeholder-dark-400 dark:placeholder-dark-500',
                         'focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent',
-                        'transition-all duration-200 resize-y min-h-[120px]',
+                        'transition-all duration-200 resize-y min-h-[100px] sm:min-h-[120px]',
                         errors.message ? 'border-red-500 focus:ring-red-500' : 'border-dark-300 dark:border-dark-700'
                       )}
                       {...register('message')}
@@ -336,7 +343,7 @@ export default function Contact() {
               </div>
               <button
                 onClick={() => setToast(null)}
-                className="text-current opacity-50 hover:opacity-100 transition-opacity"
+                className="text-current opacity-50 hover:opacity-100 transition-opacity min-h-[44px] min-w-[44px] flex items-center justify-center"
                 aria-label="Dismiss"
               >
                 <X className="w-5 h-5" />

@@ -7,6 +7,12 @@ import { cn } from '../utils/utils';
 import Button from '../components/ui/Button';
 import Badge from '../components/ui/Badge';
 
+const educationLogos = {
+  'National Institute of Technology Delhi': '/assets/logo/nitdelhi-logo.jpeg',
+  'Central Institute of Technology Kokrajhar, Assam': '/assets/logo/cit-logo.png',
+  'Vivekananda Kendra Vidyalaya Nalbari, Assam': '/assets/logo/vkv-logo.png',
+};
+
 const skillCategories = [
   { id: 'frontend', label: 'Frontend', icon: Code2 },
   { id: 'backend', label: 'Backend', icon: Code2 },
@@ -49,7 +55,7 @@ function SkillCategory({ category, skills }) {
   );
 }
 
-function TimelineItem({ item, index, type }) {
+function TimelineItem({ item, index, type, logo }) {
   const icons = {
     experience: Briefcase,
     education: GraduationCap,
@@ -73,7 +79,11 @@ function TimelineItem({ item, index, type }) {
       <div className="bg-white dark:bg-dark-900 rounded-xl border border-dark-200 dark:border-dark-800 p-5 hover:border-primary-500/50 dark:hover:border-primary-500/50 transition-colors">
         <div className="flex items-start gap-3">
           <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary-100 dark:bg-primary-900/30 flex items-center justify-center text-primary-600 dark:text-primary-400">
-            <Icon className="w-5 h-5" />
+            {logo ? (
+              <img src={logo} alt={item.school || item.company} className="w-6 h-6 object-contain" />
+            ) : (
+              <Icon className="w-5 h-5" />
+            )}
           </div>
           <div className="flex-1 min-w-0">
             <div className="flex flex-wrap items-baseline gap-2 mb-2">
@@ -82,7 +92,7 @@ function TimelineItem({ item, index, type }) {
                 {item.period}
               </span>
             </div>
-            <p className="text-primary-600 dark:text-primary-400 font-medium mb-1">{item.company}</p>
+            <p className="text-primary-600 dark:text-primary-400 font-medium mb-1">{type === 'education' ? item.school : item.company}</p>
             <p className="text-sm text-dark-500 dark:text-dark-400 mb-3 flex items-center gap-1">
               <MapPin className="w-3.5 h-3.5" />
               {item.location}
@@ -137,7 +147,9 @@ function TimelineItem({ item, index, type }) {
             )}
             
             {item.focus && (
-              <p className="mt-2 text-sm text-dark-600 dark:text-dark-400 italic">Focus: {item.focus}</p>
+              <p className="mt-2 text-sm text-dark-600 dark:text-dark-400 italic">
+                {type === 'education' ? 'Branch' : 'Focus'}: {item.focus}
+              </p>
             )}
           </div>
         </div>
@@ -186,8 +198,7 @@ export default function Resume() {
                       className="w-40 h-40 sm:w-48 sm:h-48 lg:w-56 lg:h-56 rounded-full border-4 border-dark-300/40 dark:border-dark-600/40 shadow-2xl object-cover relative z-10 hover:scale-105 transition-transform duration-300"
                     />
                 </motion.div>
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-dark-900 dark:text-dark-100 mb-4">{resumeData.personal.name}</h1>
-                <p className="text-xl sm:text-2xl text-dark-600 dark:text-dark-400 mb-8 max-w-2xl mx-auto">{resumeData.personal.title}</p>
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-dark-900 dark:text-dark-100 mb-16">{resumeData.personal.name}</h1>
                 <p className="text-lg text-dark-500 dark:text-dark-400 max-w-3xl mx-auto mb-8 leading-relaxed">{resumeData.personal.summary}</p>
                 
                 <div className="flex flex-wrap items-center justify-center gap-6 mb-8">
@@ -230,19 +241,74 @@ export default function Resume() {
                   >
                     LinkedIn
                   </Button>
-                </div>
-              </motion.div>
-            </div>
+</div>
+            </motion.div>
           </div>
+          </div>
+          {/* Bottom fade overlay to blend header into page background */}
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t
+               from-white via-transparent to-transparent
+               dark:from-dark-950 dark:via-transparent dark:to-transparent
+               pointer-events-none" />
         </header>
-        
-        <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-          <div className="grid lg:grid-cols-3 gap-12">
+
+        {/* Scroll Indicator */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.5, duration: 0.8, ease: 'easeOut' }}
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 w-full max-w-screen-xl px-4"
+        >
+          <motion.div
+            animate={{
+              y: [0, 12, 0],
+              opacity: [0.6, 1, 0.6],
+            }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            className="flex flex-col items-center gap-3 text-dark-500 dark:text-dark-400"
+          >
+            <motion.span
+              className="text-xs uppercase tracking-widest font-medium opacity-70"
+              animate={{ letterSpacing: ['0.2em', '0.4em', '0.2em'] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            >
+              Scroll
+            </motion.span>
+            <motion.svg
+              className="w-7 h-7 text-primary-500 drop-shadow-[0_4px_12px_rgba(14,165,233,0.4)]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              animate={{
+                y: [0, 8, 0],
+                rotate: [0, 3, -3, 0],
+              }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 5v14M19 12l-7 7-7-7" />
+            </motion.svg>
+            <motion.span
+              className="text-[10px] uppercase tracking-widest font-light opacity-50"
+              animate={{ opacity: [0.3, 0.8, 0.3] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            >
+              Explore
+            </motion.span>
+          </motion.div>
+        </motion.div>
+
+        <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative">
+          {/* Top fade overlay to blend header gradient into page background */}
+          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b
+               from-primary-50/30 via-transparent to-transparent
+               dark:from-primary-900/10 dark:via-transparent dark:to-transparent
+               pointer-events-none" />
+          <div className="grid lg:grid-cols-3 gap-12 relative z-10">
             <aside className="lg:col-span-1 space-y-8">
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
+                viewport={{ once: false, margin: '-100px' }}
                 transition={{ duration: 0.6 }}
                 className="bg-white dark:bg-dark-900 rounded-xl border border-dark-200 dark:border-dark-800 p-6"
               >
@@ -251,7 +317,7 @@ export default function Resume() {
                   Technical Skills
                 </h2>
                 {Object.entries(resumeData.skills).map(([category, skills], catIndex) => (
-                  <motion.div key={category} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: 0.4, delay: catIndex * 0.1 }} className="mb-6 last:mb-0">
+                  <motion.div key={category} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, margin: '-100px' }} transition={{ duration: 0.4, delay: catIndex * 0.1 }} className="mb-6 last:mb-0">
                     <h3 className="font-medium text-dark-900 dark:text-dark-100 mb-3 capitalize flex items-center gap-2">
                       <span className="w-2 h-2 rounded-full bg-primary-500" />
                       {category}
@@ -276,7 +342,7 @@ export default function Resume() {
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
+                viewport={{ once: false, margin: '-100px' }}
                 transition={{ duration: 0.6, delay: 0.1 }}
                 className="bg-white dark:bg-dark-900 rounded-xl border border-dark-200 dark:border-dark-800 p-6"
               >
@@ -290,7 +356,7 @@ export default function Resume() {
                       key={cert.id}
                       initial={{ opacity: 0, x: -30 }}
                       whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true, margin: '-100px' }}
+                      viewport={{ once: false, margin: '-100px' }}
                       transition={{ duration: 0.4, delay: index * 0.1 }}
                       whileHover={{ x: 5, boxShadow: '0 10px 25px -5px rgba(0,0,0,0.1)' }}
                       className="p-4 bg-dark-50 dark:bg-dark-800 rounded-lg border border-dark-200 dark:border-dark-700 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 cursor-pointer"
@@ -306,58 +372,14 @@ export default function Resume() {
                 </div>
               </motion.div>
               
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="bg-white dark:bg-dark-900 rounded-xl border border-dark-200 dark:border-dark-800 p-6"
-              >
-                <h2 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 flex items-center gap-2">
-                  <Code2 className="w-5 h-5 text-primary-600 dark:text-primary-400" />
-                  Featured Projects
-                </h2>
-                <div className="space-y-4">
-                  {resumeData.projects.map((project, index) => (
-                    <motion.a
-                      key={project.name}
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      initial={{ opacity: 0, x: -30 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true, margin: '-100px' }}
-                      transition={{ duration: 0.4, delay: index * 0.1 }}
-                      whileHover={{ x: 5, boxShadow: '0 10px 25px -5px rgba(0,0,0,0.1)' }}
-                      className="block p-4 bg-dark-50 dark:bg-dark-800 rounded-lg border border-dark-200 dark:border-dark-700 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 group"
-                    >
-                      <h4 className="font-medium text-dark-900 dark:text-dark-100 mb-1 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">{project.name}</h4>
-                      <p className="text-sm text-dark-600 dark:text-dark-400 mb-2">{project.description}</p>
-                      <div className="flex flex-wrap gap-1">
-                        {project.tech.map((tech) => (
-                          <motion.span
-                            key={tech}
-                            initial={{ opacity: 0, scale: 0.8 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: index * 0.1 + 0.03, type: 'spring', stiffness: 200 }}
-                            className="px-2 py-0.5 text-xs bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-300 rounded-full group-hover:bg-primary-200 dark:group-hover:bg-primary-800/30 transition-colors"
-                          >
-                            {tech}
-                          </motion.span>
-                        ))}
-                      </div>
-                    </motion.a>
-                  ))}
-                </div>
-              </motion.div>
-            </aside>
+              </aside>
             
             <div className="lg:col-span-2 space-y-12">
               <section id="experience">
                 <motion.h2
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: '-100px' }}
+                  viewport={{ once: false, margin: '-100px' }}
                   transition={{ duration: 0.6 }}
                   className="text-2xl font-bold text-dark-900 dark:text-dark-100 mb-8 flex items-center gap-2"
                 >
@@ -367,7 +389,7 @@ export default function Resume() {
                 <div className="relative">
                   <div className="absolute left-1.5 top-0 bottom-0 w-0.5 bg-primary-500/20" />
                   {resumeData.experience.map((item, index) => (
-                    <motion.div key={item.id} initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: 0.5, delay: index * 0.15 }}>
+                    <motion.div key={item.id} initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, margin: '-100px' }} transition={{ duration: 0.5, delay: index * 0.15 }}>
                       <TimelineItem item={item} index={index} type="experience" />
                     </motion.div>
                   ))}
@@ -378,7 +400,7 @@ export default function Resume() {
                 <motion.h2
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: '-100px' }}
+                  viewport={{ once: false, margin: '-100px' }}
                   transition={{ duration: 0.6 }}
                   className="text-2xl font-bold text-dark-900 dark:text-dark-100 mb-8 flex items-center gap-2"
                 >
@@ -387,11 +409,11 @@ export default function Resume() {
                 </motion.h2>
                 <div className="relative">
                   <div className="absolute left-1.5 top-0 bottom-0 w-0.5 bg-primary-500/20" />
-                  {resumeData.education.map((item, index) => (
-                    <motion.div key={item.id} initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-100px' }} transition={{ duration: 0.5, delay: index * 0.15 }}>
-                      <TimelineItem item={item} index={index} type="education" />
-                    </motion.div>
-                  ))}
+{resumeData.education.map((item, index) => (
+                      <motion.div key={item.id} initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, margin: '-100px' }} transition={{ duration: 0.5, delay: index * 0.15 }}>
+                        <TimelineItem item={item} index={index} type="education" logo={educationLogos[item.school]} />
+                      </motion.div>
+                    ))}
                 </div>
               </section>
               
@@ -399,7 +421,7 @@ export default function Resume() {
                 <motion.h2
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: '-100px' }}
+                  viewport={{ once: false, margin: '-100px' }}
                   transition={{ duration: 0.6 }}
                   className="text-2xl font-bold text-dark-900 dark:text-dark-100 mb-8 flex items-center gap-2"
                 >
@@ -412,7 +434,7 @@ export default function Resume() {
                       key={cert.id}
                       initial={{ opacity: 0, y: 20 }}
                       whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true, margin: '-100px' }}
+                      viewport={{ once: false, margin: '-100px' }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
                       whileHover={{ scale: 1.02, boxShadow: '0 10px 25px -5px rgba(0,0,0,0.1)' }}
                       className="bg-white dark:bg-dark-900 rounded-xl border border-dark-200 dark:border-dark-800 p-5 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 cursor-pointer"

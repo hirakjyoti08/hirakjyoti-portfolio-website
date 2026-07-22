@@ -23,6 +23,14 @@ export const socialLinks = [
     label: 'Send me an email',
     color: 'hover:text-red-500 dark:hover:text-red-400',
   },
+  {
+    id: 4,
+    name: 'YouTube',
+    url: 'https://www.youtube.com/@hirakjyotishares',
+    icon: 'Youtube',
+    label: 'Watch my videos on YouTube',
+    color: 'hover:text-red-600 dark:hover:text-red-400',
+  },
 ];
 
 export const navLinks = [

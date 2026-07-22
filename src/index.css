@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary-50: #f0f9ff;
   --color-primary-100: #e0f2fe;
@@ -409,4 +411,34 @@
 
 .animate-float-delay-1000 {
   animation-delay: -2s;
+}
+
+/* Mobile optimizations */
+html, body { max-width: 100vw; overflow-x: hidden; }
+
+* { -webkit-tap-highlight-color: transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { 
+    animation-duration: 0.01ms !important; 
+    transition-duration: 0.01ms !important; 
+  }
+}
+
+@media (max-width: 768px) {
+  body { -webkit-text-size-adjust: 100%; }
+  input, textarea, select { font-size: 16px !important; }
+}
+
+/* Mobile-first touch targets */
+@media (max-width: 768px) {
+  button, a, [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Hide scroll indicator on mobile */
+@media (max-width: 1024px) {
+  .mobile-hidden { display: none !important; }
 }

@@ -8,6 +8,7 @@ import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 import ProjectModal from './components/ProjectModal';
 import ProjectDetail from './pages/ProjectDetail';
+import ScrollToTop from './components/ui/ScrollToTop';
 
 const pageTransition = {
   initial: { opacity: 0, y: 20 },
@@ -44,6 +45,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-white dark:bg-dark-950">
       <AnimatedRoutes />
+      <ScrollToTop />
       <ProjectModal />
     </div>
   );

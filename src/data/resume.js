@@ -7,7 +7,7 @@ export const resumeData = {
     website: 'https://hirakjyoti08.github.io',
     github: 'https://github.com/hirakjyoti08',
     linkedin: 'https://www.linkedin.com/in/hirakjyoti-talukdar/',
-    summary: 'Computer Science and Engineering postgraduate student with experience in Python, C++, Machine Learning, Deep Learning, Distributed Systems, Federated Learning, and Edge/Fog Computing. Experienced in building data-intensive systems, AI-based applications, database migration pipelines, and distributed computing solutions. Interested in AI/ML, analytics, distributed systems, and systems engineering.',
+    summary: "I'm passionate about building intelligent software that scales from AI-powered applications to distributed systems and modern backend infrastructure.",
   },
   experience: [
     {

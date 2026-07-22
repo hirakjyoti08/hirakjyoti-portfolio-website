@@ -79,7 +79,7 @@ Xtract is a research paper recommendation system that leverages state-of-the-art
     category: 'ml',
     image: '/assets/projects/graphics/Xtract_graphics.png',
     github: 'https://github.com/hirakjyoti08/Xtract-Recommendation_System',
-    live: null,
+    live: 'https://xtract-recommendation-system.vercel.app/',
     featured: true,
     stats: { papers: '2.8M', latency: '<200ms', precision: '0.78@10' },
   },
@@ -243,11 +243,56 @@ score = 0.4*cpu_score + 0.3*ram_score + 0.2*bandwidth_score + 0.1*battery_score
     live: null,
     featured: true,
     stats: { nodes: '20', failover: '<3s', convergence: '98%' },
+},
+  {
+    id: 6,
+    title: 'College TechFest Web',
+    shortDesc: 'Official website for Techcracy 2023 college technical festival with event management, registration, and live updates',
+    description: 'Developed the official web platform for Techcracy 2023, the annual technical festival. Built a responsive multi-page website featuring event listings, online registration system, schedule management, and real-time announcements. Implemented admin dashboard for event organizers to manage registrations and content.',
+    longDescription: `
+## Overview
+
+College TechFest Web is the official digital platform for Techcracy 2023, the annual technical festival. The website serves as the primary interface for students to explore events, register for competitions, and stay updated with festival announcements.
+
+## Key Features
+
+- **Event Management**: Dynamic event listings with categories, rules, and schedules
+- **Online Registration**: Secure registration system with form validation and confirmation emails
+- **Admin Dashboard**: Organizer panel for managing events, viewing registrations, and posting updates
+- **Responsive Design**: Mobile-first approach ensuring accessibility across devices
+- **Real-time Updates**: Live announcement system for schedule changes and important notices
+
+## Technical Implementation
+
+**Frontend**:
+- React with modern hooks and context API for state management
+- Tailwind CSS for responsive, utility-first styling
+- Component-based architecture for maintainability
+
+**Backend Integration**:
+- RESTful API design for registration and data management
+- Form validation and sanitization
+- Email notification system for registration confirmations
+
+## Results
+
+- Successfully handled 500+ student registrations
+- Zero downtime during the 3-day festival
+- Positive feedback from organizers and participants
+    `,
+    tech: ['React', 'Tailwind CSS', 'JavaScript', 'HTML/CSS', 'REST API'],
+    category: 'web',
+    image: '/assets/projects/graphics/TechFest.png',
+    github: 'https://github.com/hirakjyoti08/Techcracy2023_WebpageDesign',
+    live: 'https://techcracy2023.cit.ac.in/',
+    featured: true,
+    stats: { registrations: '500+', events: '20+', uptime: '100%' },
   },
 ];
 
 export const categories = [
   { id: 'all', label: 'All Projects', count: projects.length },
+  { id: 'web', label: 'Web Development', count: projects.filter(p => p.category === 'web').length },
   { id: 'data', label: 'Data Systems', count: projects.filter(p => p.category === 'data').length },
   { id: 'ml', label: 'Machine Learning', count: projects.filter(p => p.category === 'ml').length },
   { id: 'systems', label: 'Distributed Systems', count: projects.filter(p => p.category === 'systems').length },
