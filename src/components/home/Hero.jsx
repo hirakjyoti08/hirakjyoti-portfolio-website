@@ -56,22 +56,41 @@ export default function Hero() {
             
             <motion.div
               variants={staggerItem}
-              className="h-20 mb-8"
+              className="mb-8"
             >
-              <span className="text-base sm:text-xl lg:text-2xl font-medium text-dark-600 dark:text-dark-400 relative h-20">
-                <AnimatePresence mode="wait">
-                  <motion.span
-                    key={currentIndex}
-                    initial={{ opacity: 0, y: 30 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -30 }}
-                    transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
-                    className="absolute left-0 right-0 whitespace-nowrap"
-                  >
-                    {roles[currentIndex]}
-                  </motion.span>
-                </AnimatePresence>
-              </span>
+              <div className="lg:hidden flex justify-center">
+                <span className="text-base sm:text-xl font-medium text-dark-600 dark:text-dark-400 text-center min-h-14 flex items-center justify-center px-4">
+                  <AnimatePresence mode="wait">
+                    <motion.span
+                      key={currentIndex}
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -20 }}
+                      transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+                      className="block whitespace-nowrap text-center"
+                    >
+                      {roles[currentIndex]}
+                    </motion.span>
+                  </AnimatePresence>
+                </span>
+              </div>
+
+              <div className="hidden lg:block h-20 text-left">
+                <span className="text-base sm:text-xl lg:text-2xl font-medium text-dark-600 dark:text-dark-400 relative h-20 block">
+                  <AnimatePresence mode="wait">
+                    <motion.span
+                      key={currentIndex}
+                      initial={{ opacity: 0, y: 30 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -30 }}
+                      transition={{ duration: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
+                      className="absolute left-0 top-0 whitespace-nowrap text-left"
+                    >
+                      {roles[currentIndex]}
+                    </motion.span>
+                  </AnimatePresence>
+                </span>
+              </div>
             </motion.div>
             
             <motion.p
