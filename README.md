@@ -1,16 +1,67 @@
-# React + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio site of Hirakjyoti Talukdar
 
-Currently, two official plugins are available:
+## Tech Stack (Website)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Category | Technologies |
+|----------|--------------|
+| **Framework** | React 19, Vite 8 |
+| **Styling** | TailwindCSS 4, Framer Motion 12 |
+| **Routing** | React Router 7 |
+| **Icons** | Lucide React |
+| **Forms** | React Hook Form + Zod |
+| **PDF** | @react-pdf/renderer |
+| **Email** | emailjs-com |
+| **Linting** | Oxlint |
+| **Package Manager** | npm |
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+portfolio/
+├── public/                 # Static assets (favicon, resume.pdf, images)
+├── src/
+│   ├── components/         # Reusable UI components
+│   │   ├── home/           # Home page sections
+│   │   ├── layout/         # Navbar, Footer, Layout wrapper
+│   │   ├── projects/       # Project cards, modals
+│   │   └── ui/             # Button, Card, Badge, Input, ThemeToggle
+│   ├── context/            # React Context (Theme, Project, Modal)
+│   ├── data/               # Static data (projects, resume, skills, social)
+│   ├── hooks/              # Custom hooks (useMediaQuery)
+│   ├── pages/              # Route pages (Home, Projects, Resume, Contact)
+│   ├── utils/              # Helpers (animations, formatters)
+│   ├── App.jsx             # Root component + routing
+│   ├── main.jsx            # Entry point
+│   └── index.css           # Global styles (Tailwind)
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+└── README.md
+```
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+# Install dependencies
+npm install
+
+# Start dev server (http://localhost:5173)
+npm run dev
+
+# Production build
+npm run build
+
+# Lint
+npm run lint
+
+# Preview production build
+npm run preview
+```
+
+**Requirements:** Node.js 18+, npm 9+
+
+## License
+
+MIT
