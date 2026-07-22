@@ -89,11 +89,11 @@ export default function FeaturedProjects() {
                   )}
                 </div>
                 
-                <div className="flex items-center gap-4 text-sm text-dark-500 dark:text-dark-400">
+                <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-4 text-sm text-dark-500 dark:text-dark-400">
                   {Object.entries(project.stats).map(([key, value]) => (
-                    <span key={key} className="flex items-center gap-1">
-                      <span className="font-medium text-dark-900 dark:text-dark-100">{value}</span>
-                      <span>{key}</span>
+                    <span key={key} className="min-w-0 flex flex-col gap-0.5 rounded-xl bg-dark-50/70 dark:bg-dark-800/50 px-3 py-2 sm:bg-transparent sm:px-0 sm:py-0 sm:flex-row sm:items-center sm:gap-1">
+                      <span className="font-medium text-dark-900 dark:text-dark-100 leading-none break-words">{value}</span>
+                      <span className="leading-none break-words">{key}</span>
                     </span>
                   ))}
                 </div>

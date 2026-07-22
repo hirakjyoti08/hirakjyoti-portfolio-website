@@ -59,20 +59,20 @@ export default function Footer() {
             </div>
           </motion.div>
           
-          <div className="grid w-full grid-cols-1 gap-10 sm:grid-cols-3 sm:gap-12 xl:gap-16">
+          <div className="grid w-full grid-cols-3 gap-4 sm:gap-8 xl:gap-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Navigation</h3>
-              <ul className="space-y-3">
+              <h3 className="font-semibold text-sm sm:text-base text-dark-900 dark:text-dark-100 mb-4 w-full">Navigation</h3>
+              <ul className="space-y-2 sm:space-y-3">
                 {footerLinks.nav.map((link) => (
                   <li key={link.href}>
                     <Link
                       to={link.href}
-                      className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                      className="text-xs sm:text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -87,8 +87,8 @@ export default function Footer() {
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Connect</h3>
-              <ul className="space-y-3">
+              <h3 className="font-semibold text-sm sm:text-base text-dark-900 dark:text-dark-100 mb-4 w-full">Connect</h3>
+              <ul className="space-y-2 sm:space-y-3">
                 {socialLinks.map((social) => {
                   const Icon = iconMap[social.icon];
                   return (
@@ -97,9 +97,9 @@ export default function Footer() {
                         href={social.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-2 text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                        className="flex items-center gap-1.5 text-xs sm:text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
                       >
-                        <Icon className="w-4 h-4" aria-hidden="true" />
+                        <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
                         {social.name}
                       </a>
                     </li>
@@ -114,13 +114,13 @@ export default function Footer() {
               viewport={{ once: false }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <h3 className="font-semibold text-dark-900 dark:text-dark-100 mb-4 w-full">Legal</h3>
-              <ul className="space-y-3">
+              <h3 className="font-semibold text-sm sm:text-base text-dark-900 dark:text-dark-100 mb-4 w-full">Legal</h3>
+              <ul className="space-y-2 sm:space-y-3">
                 {footerLinks.legal.map((link) => (
                   <li key={link.href}>
                     <Link
                       to={link.href}
-                      className="text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                      className="text-xs sm:text-sm text-dark-600 dark:text-dark-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
                     >
                       {link.label}
                     </Link>

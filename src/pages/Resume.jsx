@@ -174,7 +174,7 @@ export default function Resume() {
       </Helmet>
       
       <div className="min-h-screen bg-white dark:bg-dark-950">
-        <header className="relative py-20 lg:py-28 overflow-hidden bg-white dark:bg-dark-950">
+        <header className="relative py-14 sm:py-20 lg:py-28 overflow-hidden bg-white dark:bg-dark-950">
           <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5" />
           <div className="absolute inset-0 bg-gradient-to-br from-primary-50/50 via-transparent to-purple-50/50 dark:from-primary-900/20 dark:via-transparent dark:to-purple-900/20" />
           <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -198,10 +198,10 @@ export default function Resume() {
                       className="w-40 h-40 sm:w-48 sm:h-48 lg:w-56 lg:h-56 rounded-full border-4 border-dark-300/40 dark:border-dark-600/40 shadow-2xl object-cover relative z-10 hover:scale-105 transition-transform duration-300"
                     />
                 </motion.div>
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-dark-900 dark:text-dark-100 mb-16">{resumeData.personal.name}</h1>
-                <p className="text-lg text-dark-500 dark:text-dark-400 max-w-3xl mx-auto mb-8 leading-relaxed">{resumeData.personal.summary}</p>
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-dark-900 dark:text-dark-100 mb-8 sm:mb-12">{resumeData.personal.name}</h1>
+                <p className="text-base sm:text-lg text-dark-500 dark:text-dark-400 max-w-3xl mx-auto mb-6 sm:mb-8 leading-relaxed px-1">{resumeData.personal.summary}</p>
                 
-                <div className="flex flex-wrap items-center justify-center gap-6 mb-8">
+                <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mb-6 sm:mb-8">
                   <div className="flex items-center gap-2 text-dark-600 dark:text-dark-400">
                     <MapPin className="w-5 h-5" />
                     {resumeData.personal.location}
@@ -212,14 +212,15 @@ export default function Resume() {
                   </div>
                 </div>
                 
-                <div className="flex items-center justify-center gap-4 flex-wrap">
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 flex-wrap w-full max-w-xl mx-auto">
                   <a
                     href="/resume.pdf"
                     download="Hirakjyoti_Talukdar_Resume.pdf"
                     onClick={handleDownload}
+                    className="w-full sm:w-auto"
                   >
                     <Button
-                      className="bg-primary-600 text-white hover:bg-primary-700 px-8 py-3 text-lg"
+                      className="w-full sm:w-auto bg-primary-600 text-white hover:bg-primary-700 px-6 sm:px-8 py-3 text-base sm:text-lg"
                       leftIcon={<Download className="w-5 h-5" />}
                     >
                       {downloadPdf ? 'Preparing...' : 'Download PDF'}
@@ -227,7 +228,7 @@ export default function Resume() {
                   </a>
                   <Button
                     variant="outline"
-                    className="border-dark-300 dark:border-dark-600 text-dark-700 dark:text-dark-300 hover:bg-dark-100 dark:hover:bg-dark-800 px-8 py-3 text-lg"
+                    className="w-full sm:w-auto border-dark-300 dark:border-dark-600 text-dark-700 dark:text-dark-300 hover:bg-dark-100 dark:hover:bg-dark-800 px-6 sm:px-8 py-3 text-base sm:text-lg"
                     onClick={() => window.open(resumeData.personal.github, '_blank')}
                     leftIcon={<GitBranch className="w-5 h-5" />}
                   >
@@ -235,7 +236,7 @@ export default function Resume() {
                   </Button>
                   <Button
                     variant="outline"
-                    className="border-dark-300 dark:border-dark-600 text-dark-700 dark:text-dark-300 hover:bg-dark-100 dark:hover:bg-dark-800 px-8 py-3 text-lg"
+                    className="w-full sm:w-auto border-dark-300 dark:border-dark-600 text-dark-700 dark:text-dark-300 hover:bg-dark-100 dark:hover:bg-dark-800 px-6 sm:px-8 py-3 text-base sm:text-lg"
                     onClick={() => window.open(resumeData.personal.linkedin, '_blank')}
                     leftIcon={<GitFork className="w-5 h-5" />}
                   >
@@ -257,7 +258,7 @@ export default function Resume() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.5, duration: 0.8, ease: 'easeOut' }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2 w-full max-w-screen-xl px-4"
+          className="hidden md:block absolute bottom-10 left-1/2 -translate-x-1/2 w-full max-w-screen-xl px-4"
         >
           <motion.div
             animate={{

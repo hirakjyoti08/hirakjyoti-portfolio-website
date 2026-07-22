@@ -33,7 +33,7 @@ export default function ProjectModal() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-sm"
           onClick={closeModal}
           role="dialog"
           aria-modal="true"
@@ -43,12 +43,12 @@ export default function ProjectModal() {
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="bg-white dark:bg-dark-950 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden shadow-2xl flex flex-col"
+            className="bg-white dark:bg-dark-950 rounded-t-3xl sm:rounded-2xl max-w-4xl w-full max-h-[92vh] sm:max-h-[90vh] overflow-hidden shadow-2xl flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="flex items-center justify-between p-4 border-b border-dark-200 dark:border-dark-800 sticky top-0 bg-white/95 dark:bg-dark-950/95 backdrop-blur-sm z-10">
-              <h2 id="project-title" className="text-xl font-bold text-dark-900 dark:text-dark-100 max-w-[calc(100%-120px)] truncate">
+            <div className="flex items-center justify-between gap-3 p-3 sm:p-4 border-b border-dark-200 dark:border-dark-800 sticky top-0 bg-white/95 dark:bg-dark-950/95 backdrop-blur-sm z-10">
+              <h2 id="project-title" className="text-base sm:text-xl font-bold text-dark-900 dark:text-dark-100 max-w-[calc(100%-120px)] truncate">
                 {selectedProject.title}
               </h2>
               <div className="flex items-center gap-2">
@@ -80,14 +80,14 @@ export default function ProjectModal() {
               </div>
 
               {(selectedProject.github || selectedProject.live) && (
-                <div className="p-4 border-t border-dark-200 dark:border-dark-800">
-                  <div className="flex items-center gap-3 flex-wrap">
+                <div className="p-3 sm:p-4 border-t border-dark-200 dark:border-dark-800">
+                  <div className="grid grid-cols-1 sm:flex sm:items-center gap-3">
                     {selectedProject.github && (
                       <a
                         href={selectedProject.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 text-white text-sm font-medium rounded-lg hover:bg-primary-700 transition-colors"
+                        className="inline-flex w-full sm:w-auto justify-center items-center gap-2 px-4 py-3 bg-primary-600 text-white text-sm font-medium rounded-lg hover:bg-primary-700 transition-colors min-h-[44px]"
                       >
                         <GitBranch className="w-4 h-4" />
                         Open on GitHub
@@ -101,7 +101,7 @@ export default function ProjectModal() {
                         whileHover={{ y: -1, scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                         transition={{ duration: 0.2, ease: 'easeOut' }}
-                        className="group relative inline-flex items-center gap-2 overflow-hidden px-4 py-2 text-sm font-medium rounded-lg border border-cyan-400/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-purple-500/10 text-dark-900 dark:text-dark-100 shadow-sm shadow-cyan-500/10 transition-shadow hover:shadow-md hover:shadow-cyan-500/20 dark:hover:bg-dark-900"
+                        className="group relative inline-flex w-full sm:w-auto justify-center items-center gap-2 overflow-hidden px-4 py-3 text-sm font-medium rounded-lg border border-cyan-400/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-purple-500/10 text-dark-900 dark:text-dark-100 shadow-sm shadow-cyan-500/10 transition-shadow hover:shadow-md hover:shadow-cyan-500/20 dark:hover:bg-dark-900 min-h-[44px]"
                       >
                         <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out" />
                         <ExtLinkIcon className="relative z-10 w-4 h-4 transition-transform duration-200 group-hover:rotate-12 group-hover:scale-110" />
@@ -116,7 +116,7 @@ export default function ProjectModal() {
                 </div>
               )}
 
-              <div className="p-6 space-y-6">
+              <div className="p-4 sm:p-6 space-y-6">
                 <AnimatePresence mode="wait">
                   {activeTab === 'overview' && (
                     <motion.div
@@ -156,7 +156,7 @@ export default function ProjectModal() {
                           <Badge key={tech} variant="primary" size="sm">{tech}</Badge>
                         ))}
                       </div>
-                      <div className="mt-4 grid gap-4 md:grid-cols-2">
+                      <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
                         {selectedProject.stats && Object.entries(selectedProject.stats).map(([key, value]) => (
                           <div key={key} className="p-4 bg-dark-50 dark:bg-dark-900 rounded-xl text-center">
                             <div className="text-3xl font-bold text-primary-600 dark:text-primary-400">{value}</div>
