@@ -79,18 +79,40 @@ export default function ProjectModal() {
                 )}
               </div>
 
-              {/* GitHub button below image */}
-              {selectedProject.github && (
+              {(selectedProject.github || selectedProject.live) && (
                 <div className="p-4 border-t border-dark-200 dark:border-dark-800">
-                  <a
-                    href={selectedProject.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 text-white text-sm font-medium rounded-lg hover:bg-primary-700 transition-colors"
-                  >
-                    <GitBranch className="w-4 h-4" />
-                    Open on GitHub
-                  </a>
+                  <div className="flex items-center gap-3 flex-wrap">
+                    {selectedProject.github && (
+                      <a
+                        href={selectedProject.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-4 py-2 bg-primary-600 text-white text-sm font-medium rounded-lg hover:bg-primary-700 transition-colors"
+                      >
+                        <GitBranch className="w-4 h-4" />
+                        Open on GitHub
+                      </a>
+                    )}
+                    {selectedProject.live && (
+                      <motion.a
+                        href={selectedProject.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ y: -1, scale: 1.02 }}
+                        whileTap={{ scale: 0.98 }}
+                        transition={{ duration: 0.2, ease: 'easeOut' }}
+                        className="group relative inline-flex items-center gap-2 overflow-hidden px-4 py-2 text-sm font-medium rounded-lg border border-cyan-400/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-purple-500/10 text-dark-900 dark:text-dark-100 shadow-sm shadow-cyan-500/10 transition-shadow hover:shadow-md hover:shadow-cyan-500/20 dark:hover:bg-dark-900"
+                      >
+                        <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700 ease-out" />
+                        <ExtLinkIcon className="relative z-10 w-4 h-4 transition-transform duration-200 group-hover:rotate-12 group-hover:scale-110" />
+                        <span className="relative z-10">Live Site</span>
+                        <span className="relative z-10 ml-1 flex h-2 w-2">
+                          <span className="absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75 animate-ping" />
+                          <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-300" />
+                        </span>
+                      </motion.a>
+                    )}
+                  </div>
                 </div>
               )}
 

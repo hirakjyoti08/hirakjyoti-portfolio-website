@@ -6,7 +6,7 @@ import { fadeInUp, staggerContainer, staggerItem } from '../../utils/animations'
 import { useMediaQuery } from '../../hooks/useMediaQuery';
 
 const roles = [
-  'MTech CSE @ NIT Delhi',
+  'MTech CSE student at NIT Delhi',
   'AI/ML Enthusiast',
   'Distributed Systems',
   'Federated Learning',
