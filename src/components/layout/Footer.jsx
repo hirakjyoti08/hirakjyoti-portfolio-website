@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { GitBranch, GitFork, Send, Mail, Code, ExternalLink, Phone, Video } from 'lucide-react';
+import { GitBranch, GitFork, Send, Mail, Code, ExternalLink, Phone, Video, Terminal } from 'lucide-react';
 import { socialLinks, footerLinks } from '../../data/social';
 import { cn } from '../../utils/utils';
 
@@ -13,6 +13,7 @@ const iconMap = {
   ExternalLink,
   Phone,
   Youtube: Video,
+  Terminal,
 };
 
 export default function Footer() {

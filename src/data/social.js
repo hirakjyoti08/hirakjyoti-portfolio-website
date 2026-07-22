@@ -31,11 +31,11 @@ export const socialLinks = [
     label: 'Watch my videos on YouTube',
     color: 'hover:text-red-600 dark:hover:text-red-400',
   },
-  {
+{
     id: 5,
     name: 'LeetCode',
     url: 'https://leetcode.com/u/hirakthecoder/',
-    icon: 'Code',
+    icon: 'Terminal',
     label: 'View my LeetCode profile',
     color: 'hover:text-orange-500 dark:hover:text-orange-400',
   },
