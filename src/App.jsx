@@ -1,6 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Analytics } from '@vercel/analytics/react';
 import Layout from './components/layout/Layout';
 import Home from './pages/Home';
 import Projects from './pages/Projects';
@@ -48,7 +47,6 @@ export default function App() {
       <AnimatedRoutes />
       <ScrollToTop />
       <ProjectModal />
-      <Analytics />
     </div>
   );
 }
