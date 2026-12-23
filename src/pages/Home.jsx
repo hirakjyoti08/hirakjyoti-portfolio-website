@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import Hero from '../components/home/Hero';
+import Research from '../components/home/Research';
 import About from '../components/home/About';
-import Skills from '../components/home/Skills';
 import Experience from '../components/home/Experience';
 import CTA from '../components/home/CTA';
 import FeaturedProjects from '../components/projects/FeaturedProjects';
@@ -19,9 +19,9 @@ export default function Home() {
       
       <div className="min-h-screen">
         <Hero />
-        <About />
         <FeaturedProjects />
-        <Skills />
+        <Research />
+        <About />
         <Experience />
         <CTA />
       </div>

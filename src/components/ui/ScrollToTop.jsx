@@ -1,19 +1,17 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  const previous = useRef(pathname);
 
   useEffect(() => {
-    if (hash) {
-      const element = document.getElementById(hash.replace('#', ''));
-      if (element) {
-        element.scrollIntoView({ behavior: 'smooth' });
-      }
-    } else {
-      window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
-    }
-  }, [pathname, hash]);
+    const behavior = previous.current === pathname ? 'auto' : 'instant';
+    previous.current = pathname;
+    const target = hash && document.getElementById(hash.slice(1));
+    if (target) target.scrollIntoView({ behavior });
+    else window.scrollTo({ top: 0, left: 0, behavior });
+  }, [pathname, hash, key]);
 
   return null;
 }

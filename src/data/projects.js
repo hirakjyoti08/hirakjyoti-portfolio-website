@@ -1,8 +1,32 @@
 export const projects = [
   {
+    id: 7,
+    title: 'Sentinel: AI Operating System Assistant',
+    shortDesc: 'Ask why your Mac or Linux machine is slow and see which processes are using its resources.',
+    description: 'Sentinel combines a live terminal dashboard with an AI assistant for macOS and Linux. Ask what’s using your CPU or where your disk space went. Sentinel checks the system, explains what it finds and asks for confirmation before making changes.',
+    longDescription: `
+## From alert to explanation
+Sentinel tracks CPU, GPU, memory, disk and network activity. When resource usage spikes, it identifies the process involved and builds an incident report using process history, related processes and recent actions.
+
+## Local automation
+You can describe a rule in plain English, such as “Notify me if a process uses over 90% CPU for five minutes.” Once you confirm it, Sentinel evaluates the rule locally without calling a language model. Common system checks also work offline.
+
+## Permissions and recovery
+Sentinel separates read-only checks, reversible changes and destructive actions. It validates tool inputs with Pydantic and records actions in SQLite, including the information needed to undo supported changes.
+    `,
+    tech: ['Python', 'Textual', 'SQLite', 'psutil', 'Pydantic', 'NVIDIA Nemotron', 'Groq', 'Google Gemini'],
+    category: 'ml',
+    image: '/assets/projects/graphics/sentinel_preview.png',
+    imageAlt: 'Sentinel terminal showing the assistant, resource usage, processes, ports and audit trail',
+    github: 'https://github.com/hirakjyoti08/sentinel-ai_os_agent',
+    live: null,
+    featured: true,
+    stats: { platforms: 'macOS & Linux', tools: '20', permissionTiers: '3' },
+  },
+  {
     id: 1,
     title: 'ShiftBase: SQL to NoSQL Migrator with Performance Evaluation',
-    shortDesc: 'Automated migration pipeline for converting relational SQL databases into MongoDB and Cassandra',
+    shortDesc: 'Migrates SQL databases to MongoDB or Cassandra and compares query performance.',
     description: 'Developed an automated migration pipeline for converting relational SQL databases into MongoDB and Cassandra. Implemented schema extraction and intelligent embedding/reference strategies to transform normalized relational data into document-based structures. Designed a modular ETL pipeline using a JSON-based intermediate representation and evaluated migration strategies for scalability and performance.',
     longDescription: `
 ## Overview
@@ -39,7 +63,7 @@ Successfully migrated multiple test databases with 99.9% data integrity. Query p
   {
     id: 2,
     title: 'Xtract: Research Paper Recommendation System',
-    shortDesc: 'AI-powered research paper recommendation using SPECTER2 embeddings and FAISS similarity search on 2.8M arXiv papers',
+    shortDesc: 'Finds related research papers by meaning across 2.8 million arXiv papers.',
     description: 'Built an AI-powered research paper recommendation system that provides ranked paper recommendations based on contextual similarity. Used SPECTER2 transformer embeddings on paper titles and abstracts and processed the 2.8-million-paper arXiv dataset using chunk-based streaming and sampling. Implemented FAISS-based cosine similarity search for efficient top-N retrieval.',
     longDescription: `
 ## Overview
@@ -86,7 +110,7 @@ Xtract is a research paper recommendation system that leverages state-of-the-art
   {
     id: 3,
     title: 'Distributed Task Scheduler',
-    shortDesc: 'Master-Worker CPU scheduling simulator with POSIX TCP sockets modeling cloud workload distribution',
+    shortDesc: 'Simulates how a load balancer assigns CPU tasks across a network of workers.',
     description: 'Architected a distributed Master-Worker CPU scheduling simulator to model cloud-based workload distribution using TCP/IP sockets. Implemented a central load balancer that distributes workloads across remote worker nodes. Worker nodes queue incoming workloads and execute scheduling algorithms including FCFS, SJF, and Round Robin.',
     longDescription: `
 ## Overview
@@ -137,7 +161,7 @@ tech: ['C++', 'STL', 'POSIX TCP Sockets', 'Distributed Systems', 'CPU Scheduling
   {
     id: 4,
     title: 'QSnake: Deep Reinforcement Learning Snake Agent (DQN)',
-    shortDesc: 'Autonomous Snake agent using Deep Q-Network with 11-state representation and epsilon-greedy exploration',
+    shortDesc: 'Trains a Snake agent to choose its next move using a Deep Q-Network.',
     description: 'Built an autonomous Snake game agent using a Deep Q-Network with an 11-state representation and relative action space. Implemented Bellman-based Q-learning, experience replay, and epsilon-greedy exploration using a linear Q-network. The agent demonstrated effective learning within approximately 100 training episodes.',
     longDescription: `
 ## Overview
@@ -192,7 +216,7 @@ QSnake demonstrates Deep Q-Learning (DQN) applied to the classic Snake game. The
   {
     id: 5,
     title: 'FedSwitch: Decentralized Server/Client Role Allocation in Federated Learning',
-    shortDesc: 'Decentralized FL architecture with dynamic server role allocation based on node capabilities and automatic failover',
+    shortDesc: 'Selects a coordinator for federated learning and replaces it if a node fails.',
     description: 'Developed a decentralized Federated Learning architecture that eliminates dependency on a permanent central server. Nodes are ranked according to hardware capabilities and performance data, allowing the most capable node to dynamically assume the server role. Implemented automatic server failover, enabling the next eligible node to take over when the active server fails.',
     longDescription: `
 ## Overview
@@ -247,7 +271,7 @@ score = 0.4*cpu_score + 0.3*ram_score + 0.2*bandwidth_score + 0.1*battery_score
   {
     id: 6,
     title: 'College TechFest Web',
-    shortDesc: 'Official website for Techcracy 2023 college technical festival with event management, registration, and live updates',
+    shortDesc: 'Helped Techcracy 2023 attendees discover events, register and follow festival updates.',
     description: 'Developed the official web platform for Techcracy 2023, the annual technical festival. Built a responsive multi-page website featuring event listings, online registration system, schedule management, and real-time announcements. Implemented admin dashboard for event organizers to manage registrations and content.',
     longDescription: `
 ## Overview
@@ -294,7 +318,7 @@ export const categories = [
   { id: 'all', label: 'All Projects', count: projects.length },
   { id: 'web', label: 'Web Development', count: projects.filter(p => p.category === 'web').length },
   { id: 'data', label: 'Data Systems', count: projects.filter(p => p.category === 'data').length },
-  { id: 'ml', label: 'Machine Learning', count: projects.filter(p => p.category === 'ml').length },
+  { id: 'ml', label: 'AI & Machine Learning', count: projects.filter(p => p.category === 'ml').length },
   { id: 'systems', label: 'Distributed Systems', count: projects.filter(p => p.category === 'systems').length },
 ];
 
