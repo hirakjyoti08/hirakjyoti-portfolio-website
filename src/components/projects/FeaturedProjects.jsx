@@ -3,14 +3,19 @@ import { useState } from 'react';
 import useProjectScroll from '../../hooks/useProjectScroll';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ArrowUpRight, LayoutGrid } from 'lucide-react';
-import { categories, getFeaturedProjects, getProjectsByCategory } from '../../data/projects';
+import { categories, projects, getProjectsByCategory } from '../../data/projects';
 import { useProjectModal } from '../../context/ProjectModalContext';
 
 function Project({ project }) {
   const { openProject } = useProjectModal();
   const title = project.title.split(':')[0];
+  function showProject(event) {
+    // Restore focus to the card on close, including in browsers that don't focus on tap.
+    event.currentTarget.focus({ preventScroll: true });
+    openProject(project);
+  }
   return (
-    <button className="work" onClick={() => openProject(project)} aria-label={'Explore ' + title}>
+    <button className="work" onClick={showProject} aria-haspopup="dialog" aria-label={'Explore ' + title}>
       <ProjectArt id={project.id} />
       <span className="work-copy">
         <strong>{title} <ArrowUpRight size={23} /></strong>
@@ -40,7 +45,6 @@ export function ProjectGrid() {
 
 export default function FeaturedProjects() {
   const { section, rail, slide, range } = useProjectScroll();
-  const projects = getFeaturedProjects();
   const count = projects.length;
   const visible = range.end - range.start + 1;
   return (
@@ -63,7 +67,7 @@ export default function FeaturedProjects() {
                 {visible > 1 ? range.start + '–' + range.end : range.start} of {count}
               </span>
               <div className="rail-track" aria-hidden="true">
-                <div style={{ width: (visible / count) * 100 + '%', transform: 'translateX(' + 100*(range.start-1)/visible + '%)' }} />
+                <div style={{ width: (visible / count) * 100 + '%' }} />
               </div>
             </div>
             <Link className="view-all" to="/projects"><LayoutGrid size={17} /> All projects</Link>

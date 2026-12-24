@@ -1,0 +1,94 @@
+.lab-console {
+  display: grid; grid-template-columns: minmax(0,1fr); align-items: center; min-height: 100cqh; padding: 32px 0;
+  background: radial-gradient(circle at 76% 60%,#112645,#081321 55%,#060f1d);
+}
+.lab-console .wrap { color: white; min-width: 0; }
+.console-meta, .console-meta span, .quick-commands, .lab-console form, .lab-console button,
+.processes, .power-bar { display: flex; align-items: center; gap: 9px; }
+.console-meta { flex-wrap: wrap; font-weight: 660; font-size: 15px; }
+.console-meta span { color: var(--tint); margin-left: 12px; font: 13px ui-monospace,monospace; }
+.console-meta span::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 10px currentColor; }
+.lab-console h2 { margin: 14px 0; }
+.telemetry { color: var(--tint); display: grid; align-items: center; grid-template-columns: 1fr 24%; gap: 7%; font-variant-numeric: tabular-nums; }
+.signal {
+  position: relative; height: clamp(112px,24cqh,156px); margin: 26px 0 0;
+  background: linear-gradient(#97cff929 1px,transparent 1px),linear-gradient(90deg,#97cff929 1px,transparent 1px);
+  background-size: 10% 25%; border-bottom: 1px solid #97cff929; border-right: 1px solid #97cff929;
+}
+.signal svg, .signal input, .dial svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.signal polyline { stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linejoin: round; filter: drop-shadow(0 0 5px currentColor); }
+.signal input { opacity: 0; touch-action: pan-y; cursor: crosshair; }
+.signal:focus-within { outline: 1px solid currentColor; outline-offset: 5px; }
+.signal i { position: absolute; transform: translate(-50%,-50%); width: 10px; height: 10px; border-radius: 50%; background: white; box-shadow: 0 0 12px 3px currentColor; }
+.signal span { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); font: 650 14px ui-monospace,monospace; }
+.dial { position: relative; width: min(100%, 36cqh); margin: auto; aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.dial circle { transform-origin: center; transform: rotate(133deg); }
+.dial circle { fill: none; stroke: #25364d; stroke-width: 7; stroke-linecap: round; }
+.dial circle + circle { stroke: currentColor; transition: stroke-dasharray .45s; filter: drop-shadow(0 0 3px color-mix(in srgb,currentColor 60%,transparent)); }
+.dial strong { color: white; font-size: clamp(24px,4.4cqw,49px); letter-spacing: -.05em; }
+.dial small { font-size: .5em; color: #b3c7da; }
+.dial span { color: #c0ccdf; font: 14px ui-monospace,monospace; text-align: center; }
+.lab-console p { font-size: 15px; line-height: 1.6; color: #cbd8eb; min-height: 3.2em; margin: 12px 0; }
+.quick-commands { flex-wrap: wrap; gap: 6px; }
+.quick-commands button { padding: 8px 12px; border: 1px solid #3a516e; font-weight: 610; font-size: 13px; border-radius: 8px; }
+.quick-commands button:hover { border-color: var(--tint); color: var(--tint); }
+.lab-console form {
+  background: #07121f; border-radius: 13px; padding: 7px 8px 7px 16px; color: var(--tint); margin-top: 16px;
+  border: 1px solid color-mix(in srgb,var(--tint) 60%,transparent);
+}
+.lab-console form input { font: 15px ui-monospace,monospace; color: white; min-width: 0; flex: 1; }
+.lab-console input::placeholder { color: #92a5c3; }
+.lab-console form button { justify-content: center; height: 40px; padding: 0 14px; border-radius: 8px; font-size: 14px; font-weight: 700; }
+.lab-console form button:first-of-type { background: var(--tint); color: #071629; }
+.lab-console form button:hover { background: white; color: #071629; }
+.lab-console :focus-visible { outline-color: var(--tint); }
+.tour-demo.lab-7 { background: radial-gradient(ellipse at 76% 50%,#fff1e3 10%,#f6f4ff 68%); }
+.dark .tour-demo.lab-7 { background: radial-gradient(ellipse at 76% 50%,#342d47,#0c1227); }
+.lab-7 .tour-grid { grid-template-columns: 33% 64%; }
+.lab-7 .demo-stage { padding: 0; background: none; box-shadow: none; color: var(--ink); }
+.processes { justify-content: center; }
+.workbench button { color: var(--ink); border: 1px solid var(--rule); background: var(--paper); box-shadow: 0 4px 0 var(--rule); }
+.processes button { cursor: grab; touch-action: none; user-select: none; }
+.processes button[aria-pressed=true] { color: white; background: #1946df; box-shadow: 0 4px 0 #0a2684; border-color: #4d80ff; }
+.processes button:active { cursor: grabbing; }
+.workbench button:hover { border-color: var(--blue); }
+.workbench small { font-size: .85em; opacity: .9; }
+.board-space { position: relative; margin: 32px 0; }
+.motherboard { width: 100%; overflow: visible; filter: drop-shadow(0 16px 10px #40366a36); }
+.cpu { transform-origin: center; transition: transform .2s; }
+.cpu[data-armed=true] { transform: translateY(-14px); filter: drop-shadow(0 0 12px #1657feaa); }
+.drag-process {
+  pointer-events: none; transform: translate(-50%,-75%) rotate(-8deg); position: absolute; font-weight: 780;
+  color: #321601; padding: 14px; background: linear-gradient(145deg,#ffd870,#ff961e); border: 1px solid white;
+  box-shadow: 0 6px #ed6607,0 12px 16px #3c160633; border-radius: 12px;
+}
+.power-bar { padding: 10px 14px; background: var(--paper); border-radius: 16px; box-shadow: 0 6px 24px #24388b12; font-size: 14px; }
+.power-bar meter { width: 0; flex: 1; min-width: 0; height: 18px; }
+.power-bar meter::-webkit-meter-optimum-value { background: #2451ed; border-radius: 10px; }
+.power-bar button { box-shadow: none; font-size: 13px; }
+@media (prefers-reduced-motion: no-preference) {
+  .cpu[data-armed=true] { transition: transform .2s; }
+  .processes:has(:active) + .board-space .charge { animation: current-flow 1s linear infinite; }
+  @keyframes current-flow { to { stroke-dashoffset: -76; } }
+}
+@media(max-width: 800px) {
+  .lab-console { padding: 72px 0 26px; }
+  .lab-console h2 { font-size: 30px; }
+  .telemetry { grid-template-columns: 1fr 32%; gap: 6%; }
+  .dial strong { font-size: clamp(18px,6cqw,26px); }
+  .dial span { font-size: 10px; max-width: 70%; }
+  .signal { height: 106px; }
+  .lab-console p { margin: 20px 0; font-size: 14px; }
+  .quick-commands button { padding: 7px 9px; font-size: 12px; }
+  .lab-console form { padding-inline: 10px; margin-top: 12px; }
+  .lab-console form button:last-child { display: none; }
+  .lab-7 .tour-grid { grid-template-columns: 1fr; gap: 28px; }
+}
+@media(max-width: 950px) {
+  .processes { gap: 6px; }
+  .processes button { padding: 8px 7px; font-size: 12px; }
+  .workbench button svg { width: 15px; }
+  .processes small { display: none; }
+  .power-bar { padding: 6px 9px; font-size: 12px; }
+  .power-bar button { padding: 6px; font-size: 11px; }
+}
